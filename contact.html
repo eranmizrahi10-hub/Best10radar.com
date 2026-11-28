@@ -29,9 +29,30 @@
   footer a{color:#B9B5A6;text-decoration:none;margin-right:16px;}
   footer .wrap{max-width:920px;}
 </style>
+<style id="mnav">
+header.site{position:relative;z-index:60}
+header.site .nav{display:flex;justify-content:space-between;align-items:center;max-width:920px;margin:0 auto;padding:0 24px}
+header.site .brand a{color:#fff;text-decoration:none}
+header.site nav.links{display:flex;align-items:center;gap:26px}
+header.site nav.links a{margin:0;font-size:14.5px;color:#CBC7B8;text-decoration:none}
+header.site nav.links a:hover{color:#fff}
+header.site .burger,header.site .mclose{display:none;background:none;border:0;padding:8px;margin:-8px;cursor:pointer;color:#fff;line-height:0}
+.mscrim{display:none}
+@media (max-width:760px){
+  header.site{padding:14px 0}
+  header.site .burger{display:block}
+  header.site nav.links{position:fixed;top:0;right:0;bottom:0;width:80%;max-width:340px;background:#fff;z-index:100;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:0;padding:84px 32px 32px;transform:translateX(105%);visibility:hidden;transition:transform .25s ease,visibility 0s .25s;box-shadow:-8px 0 30px rgba(0,0,0,.25)}
+  header.site nav.links.open{transform:none;visibility:visible;transition:transform .25s ease}
+  header.site nav.links a{font-size:24px;font-weight:500;color:#10161C;padding:16px 0;width:100%;border-bottom:1px solid #EEE9DC}
+  header.site nav.links a:hover{color:#B9741A}
+  header.site .mclose{display:block;position:absolute;top:22px;right:22px;color:#10161C}
+  .mscrim{display:block;position:fixed;inset:0;background:rgba(10,14,18,.55);z-index:55;opacity:0;pointer-events:none;transition:opacity .25s}
+  .mscrim.open{opacity:1;pointer-events:auto}
+}
+</style>
 </head>
 <body>
-<header class="site"><div class="nav"><div class="brand"><a href="index.html">Best<span>Radar</span></a></div><a class="back" href="index.html">&larr; Back to comparison</a></div></header>
+<header class="site"><div class="nav"><div class="brand"><a href="index.html">Best<span>Radar</span></a></div><button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mnav-links"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M3 6h20M3 13h20M3 20h20"/></svg></button><nav class="links" id="mnav-links" aria-label="Main"><button class="mclose" aria-label="Close menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 4l16 16M20 4L4 20"/></svg></button><a href="index.html#compare">Compare</a><a href="index.html#top-picks">Reviews</a><a href="categories.html">Categories</a><a href="guides.html">Guides</a></nav></div></header><div class="mscrim"></div><div class="mscrim"></div><div class="mscrim"></div>
 <main><div class="wrap">
 <h1>Contact us</h1>
 <p class="updated">Last updated: November 2026</p>
@@ -45,5 +66,6 @@
 <p>We are an independent comparison site and cannot change or cancel a service you bought from a provider. For account, billing, or installation issues, contact the provider directly.</p>
 </div></main>
 <footer><div class="wrap"><a href="categories.html">Categories</a><a href="guides.html">Guides</a><a href="about.html">About us</a><a href="cookies.html">Cookie policy</a><a href="terms.html">Terms of use</a><a href="privacy.html">Privacy policy</a><a href="contact.html">Contact</a></div></footer>
+<script id="mnavjs">(function(){var n=document.getElementById("mnav-links"),s=document.querySelector(".mscrim"),b=document.querySelector(".burger");if(!n||!b)return;function o(v){n.classList.toggle("open",v);s.classList.toggle("open",v);b.setAttribute("aria-expanded",v);document.body.style.overflow=v?"hidden":""}b.addEventListener("click",function(){o(true)});s.addEventListener("click",function(){o(false)});n.querySelector(".mclose").addEventListener("click",function(){o(false)});n.addEventListener("click",function(e){if(e.target.tagName==="A")o(false)});document.addEventListener("keydown",function(e){if(e.key==="Escape")o(false)});})();</script>
 </body>
 </html>

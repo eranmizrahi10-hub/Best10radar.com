@@ -56,12 +56,34 @@
   footer .wrap{max-width:920px;}
   footer p{margin:12px 0 0;font-size:12.5px;color:#8C8879;}
 </style>
+<style id="mnav">
+header.site{position:relative;z-index:60}
+header.site .nav{display:flex;justify-content:space-between;align-items:center;max-width:920px;margin:0 auto;padding:0 24px}
+header.site .brand a{color:#fff;text-decoration:none}
+header.site nav.links{display:flex;align-items:center;gap:26px}
+header.site nav.links a{margin:0;font-size:14.5px;color:#CBC7B8;text-decoration:none}
+header.site nav.links a:hover{color:#fff}
+header.site .burger,header.site .mclose{display:none;background:none;border:0;padding:8px;margin:-8px;cursor:pointer;color:#fff;line-height:0}
+.mscrim{display:none}
+@media (max-width:760px){
+  header.site{padding:14px 0}
+  header.site .burger{display:block}
+  header.site nav.links{position:fixed;top:0;right:0;bottom:0;width:80%;max-width:340px;background:#fff;z-index:100;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:0;padding:84px 32px 32px;transform:translateX(105%);visibility:hidden;transition:transform .25s ease,visibility 0s .25s;box-shadow:-8px 0 30px rgba(0,0,0,.25)}
+  header.site nav.links.open{transform:none;visibility:visible;transition:transform .25s ease}
+  header.site nav.links a{font-size:24px;font-weight:500;color:#10161C;padding:16px 0;width:100%;border-bottom:1px solid #EEE9DC}
+  header.site nav.links a:hover{color:#B9741A}
+  header.site .mclose{display:block;position:absolute;top:22px;right:22px;color:#10161C}
+  .mscrim{display:block;position:fixed;inset:0;background:rgba(10,14,18,.55);z-index:55;opacity:0;pointer-events:none;transition:opacity .25s}
+  .mscrim.open{opacity:1;pointer-events:auto}
+}
+</style>
 </head>
 <body>
-<header class="site"><div class="nav"><div class="brand"><a href="index.html">Best<span>Radar</span></a></div><a class="back" href="hearing-aids.html">&larr; Back to comparison</a></div></header>
+<header class="site"><div class="nav"><div class="brand"><a href="index.html">Best<span>Radar</span></a></div><button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mnav-links"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M3 6h20M3 13h20M3 20h20"/></svg></button><nav class="links" id="mnav-links" aria-label="Main"><button class="mclose" aria-label="Close menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 4l16 16M20 4L4 20"/></svg></button><a href="hearing-aids.html#compare">Compare</a><a href="hearing-aids-reviews.html">Reviews</a><a href="hearing-aids-articles.html">Articles</a><a href="categories.html">Categories</a></nav></div></header><div class="mscrim"></div><div class="mscrim"></div><div class="mscrim"></div>
 <main><div class="wrap">
 <div class="crumbs"><a href="index.html">Home</a> / <a href="hearing-aids.html">Hearing aids</a> / Articles</div><h1>Hearing Aid Guides</h1><p>Plain-language guides to buying hearing aids online. Ready to choose? <a href="hearing-aids.html">Compare retailers</a>.</p><div class="note">Best Radar is supported by affiliate relationships, so we may earn a commission if you buy through links on this site, at no extra cost to you. Our scores and descriptions are our own assessment. Prices and terms change often, so confirm current details with the provider.</div><div class="cards"><div class="gcard"><h2><a href="hearing-aids-otc-vs-prescription.html">Over-the-Counter vs. Prescription Hearing Aids: Which Is Right for You?</a></h2><p>What OTC hearing aids are, who they are meant for, and when to see a professional first.</p><a class="more" href="hearing-aids-otc-vs-prescription.html">Read the guide &rarr;</a></div><div class="gcard"><h2><a href="hearing-aid-cost-guide.html">How Much Do Hearing Aids Cost in 2026?</a></h2><p>Price ranges for OTC and prescription hearing aids, plus add-on costs to watch.</p><a class="more" href="hearing-aid-cost-guide.html">Read the guide &rarr;</a></div><div class="gcard"><h2><a href="how-to-shop-for-hearing-aids.html">8 Steps for Shopping for Hearing Aids With Confidence</a></h2><p>A practical checklist for buying hearing aids online or in a clinic.</p><a class="more" href="how-to-shop-for-hearing-aids.html">Read the guide &rarr;</a></div></div><div class="note"><strong>Not medical advice.</strong> This page is general information. If you have sudden hearing loss, ear pain, drainage, dizziness, or hearing loss or ringing in only one ear, see a doctor or hearing health professional before buying hearing aids.</div>
 </div></main>
 <footer><div class="wrap"><a href="categories.html">Categories</a><a href="guides.html">Guides</a><a href="about.html">About us</a><a href="cookies.html">Cookie policy</a><a href="terms.html">Terms of use</a><a href="privacy.html">Privacy policy</a><a href="contact.html">Contact</a><p>We may earn a commission when you buy through links on this site. <a href="about.html#disclosure" style="margin:0;text-decoration:underline">Advertising disclosure</a></p></div></footer>
+<script id="mnavjs">(function(){var n=document.getElementById("mnav-links"),s=document.querySelector(".mscrim"),b=document.querySelector(".burger");if(!n||!b)return;function o(v){n.classList.toggle("open",v);s.classList.toggle("open",v);b.setAttribute("aria-expanded",v);document.body.style.overflow=v?"hidden":""}b.addEventListener("click",function(){o(true)});s.addEventListener("click",function(){o(false)});n.querySelector(".mclose").addEventListener("click",function(){o(false)});n.addEventListener("click",function(e){if(e.target.tagName==="A")o(false)});document.addEventListener("keydown",function(e){if(e.key==="Escape")o(false)});})();</script>
 </body>
 </html>
