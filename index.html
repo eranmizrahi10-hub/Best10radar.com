@@ -142,15 +142,24 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
 }
   /* coral theme */
   :root{--paper:#FBF4F1;--line:#F0DED8;--coral:#F57F92}
-  header.site{background:var(--coral)}
+  header.site{background:#fff;border-bottom:1px solid #EADFDA}
+  .disc-bar{background:#fff;border-bottom:1px solid #EADFDA;font-size:13px;color:#2A333B;line-height:1.45}
+  .disc-bar .wrap{display:flex;gap:6px 14px;justify-content:space-between;align-items:baseline;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+  .disc-bar a{align-self:flex-end;margin-left:auto;color:#10161C;text-decoration:underline;white-space:nowrap}
+  header.site .brand,header.site .brand a{color:#10161C!important}
+  header.site .burger,header.site .mclose{color:#10161C}
   .hero{background:var(--coral)}
   .hero::before{display:none}
   .hero p{color:#fff;opacity:.95}
   .hero .ps{color:#fff;opacity:.9}
-  header.site .brand span,footer .brand span{color:#fff!important}
+  footer .brand span{color:#fff!important}
+  header.site .brand span{color:#E5566D}
+  header.site .logo-text{color:#10161C!important}
+  header.site .logo-text span{color:#E5566D!important}
   .hero .badge{color:#fff;background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.55)}
   .hero .badge i{background:#fff}
-  header.site nav.links a,header.site .links a{color:#fff}
+  header.site nav.links a{color:#2A333B}
+  header.site nav.links a:hover{color:#E5566D}
   .ct{box-shadow:0 2px 10px rgba(120,30,50,.18)}
   .ct:hover{box-shadow:0 8px 20px rgba(120,30,50,.28)}
   .ci{background:#FFEDF0;color:#E5566D}
@@ -165,6 +174,7 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
 </style>
 </head>
 <body>
+<div class="disc-bar"><div class="wrap"><span>We earn commissions from brands listed on this site, which influences how listings are presented.</span><a href="about.html#disclosure">Advertising Disclosure</a></div></div>
 <header class="site"><div class="nav"><div class="brand"><a href="/" aria-label="Best Radar home"><svg class="logo-mark" viewBox="0 0 40 40" width="34" height="34" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#E1962E"/><circle cx="20" cy="20" r="12" fill="none" stroke="#10161C" stroke-width="2.2"/><circle cx="20" cy="20" r="5" fill="none" stroke="#10161C" stroke-width="2.2"/><path d="M20 20L31 9" stroke="#10161C" stroke-width="2.8" stroke-linecap="round"/><circle cx="29.5" cy="26" r="2.7" fill="#fff"/></svg><span class="logo-text">Best<span>Radar</span></span></a></div><button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mnav-links"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M3 6h20M3 13h20M3 20h20"/></svg></button><nav class="links" id="mnav-links" aria-label="Main"><button class="mclose" aria-label="Close menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 4l16 16M20 4L4 20"/></svg></button><a href="/">Categories</a><a href="guides.html">Guides</a><a href="about.html">About us</a><a href="contact.html">Contact</a></nav></div></header><div class="mscrim"></div><div class="mscrim"></div><div class="mscrim"></div><div class="mscrim"></div><div class="mscrim"></div>
 <div class="hero"><div class="wrap">
   <div class="badge"><i></i>Updated November 2026</div>
