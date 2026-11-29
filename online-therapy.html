@@ -257,6 +257,8 @@
   .pick-top{display:flex;flex-direction:row-reverse;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
   .pick-top .pick-num{margin:0}
   .pick-logo{height:40px;max-width:150px;object-fit:contain;object-position:left center;display:block}
+  .pick-card h3.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;margin:0;padding:0}
+  .pick-card .pick-meta{margin-top:0}
 </style>
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <style id="mnav">
@@ -677,7 +679,7 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
     <div class="top-picks">
       <div class="pick-card">
         <div class="pick-top"><div class="pick-num">1</div><img class="pick-logo" src="Logos/BetterHelp.png" alt="BetterHelp logo" loading="lazy" onerror="this.style.display='none'"></div>
-        <h3>BetterHelp</h3>
+        <h3 class="sr">BetterHelp</h3>
         <div class="pick-meta"><div>Best for: flexible access</div><div>$70–$100/week (reported)</div></div>
         <p>One live session a week plus messaging, with video, phone or live chat. Commercial insurance is accepted for a copay in all 50 states.</p>
         <div class="pros-cons">
@@ -687,7 +689,7 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
       </div>
       <div class="pick-card">
         <div class="pick-top"><div class="pick-num">2</div><img class="pick-logo" src="Logos/Rula.png" alt="Rula logo" loading="lazy" onerror="this.style.display='none'"></div>
-        <h3>Rula</h3>
+        <h3 class="sr">Rula</h3>
         <div class="pick-meta"><div>Best for: using insurance</div><div>About $15 avg with insurance</div></div>
         <p>In-network with 120+ plans, including Medicare, with about 60-minute video sessions for individuals, couples and families.</p>
         <div class="pros-cons">
@@ -697,7 +699,7 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
       </div>
       <div class="pick-card">
         <div class="pick-top"><div class="pick-num">3</div><img class="pick-logo" src="Logos/ReGain.png" alt="ReGain logo" loading="lazy" onerror="this.style.display='none'"></div>
-        <h3>ReGain</h3>
+        <h3 class="sr">ReGain</h3>
         <div class="pick-meta"><div>Best for: couples therapy</div><div>$70–$100/week (reported)</div></div>
         <p>Couples therapy with video sessions, unlimited messaging and expert-led classes. Matching is automatic.</p>
         <div class="pros-cons">

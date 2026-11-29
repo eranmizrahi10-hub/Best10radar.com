@@ -256,6 +256,8 @@
   .pick-top{display:flex;flex-direction:row-reverse;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
   .pick-top .pick-num{margin:0}
   .pick-logo{height:40px;max-width:150px;object-fit:contain;object-position:left center;display:block}
+  .pick-card h3.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;margin:0;padding:0}
+  .pick-card .pick-meta{margin-top:0}
 </style>
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <style id="mnav">
@@ -752,7 +754,7 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
     <div class="top-picks">
       <div class="pick-card">
         <div class="pick-top"><div class="pick-num">1</div><img class="pick-logo" src="Logos/adt.png" alt="ADT logo" loading="lazy" onerror="this.style.display='none'"></div>
-        <h3>ADT</h3>
+        <h3 class="sr">ADT</h3>
         <div class="pick-meta"><div>Best for: professional monitoring</div><div>Price varies by plan</div></div>
         <p>A long operating history and 24/7 professional monitoring, with the option of a professionally installed system or the DIY ADT Blu line, all controlled from the ADT+ app.</p>
         <div class="pros-cons">
@@ -762,7 +764,7 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
       </div>
       <div class="pick-card">
         <div class="pick-top"><div class="pick-num">2</div><img class="pick-logo" src="Logos/vivint.png" alt="Vivint logo" loading="lazy" onerror="this.style.display='none'"></div>
-        <h3>Vivint</h3>
+        <h3 class="sr">Vivint</h3>
         <div class="pick-meta"><div>Best for: active deterrence</div><div>Monitoring from $24.99/mo</div></div>
         <p>Professional installation comes with in-person training, and the Smart Deter feature uses lights and sound to scare off anyone lingering near the home.</p>
         <div class="pros-cons">
@@ -772,7 +774,7 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
       </div>
       <div class="pick-card">
         <div class="pick-top"><div class="pick-num">3</div><img class="pick-logo" src="Logos/BrinksHome.png" alt="Brinks Home logo" loading="lazy" onerror="this.style.display='none'"></div>
-        <h3>Brinks Home</h3>
+        <h3 class="sr">Brinks Home</h3>
         <div class="pick-meta"><div>Best for: all-in-one smart hub</div><div>Custom quote</div></div>
         <p>An integrated hub ties together security, cameras, and smart-home devices, with free professional installation when you commit to 36 months of monitoring.</p>
         <div class="pros-cons">

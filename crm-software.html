@@ -257,6 +257,8 @@
   .pick-top{display:flex;flex-direction:row-reverse;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
   .pick-top .pick-num{margin:0}
   .pick-logo{height:40px;max-width:150px;object-fit:contain;object-position:left center;display:block}
+  .pick-card h3.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;margin:0;padding:0}
+  .pick-card .pick-meta{margin-top:0}
 </style>
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <style id="mnav">
@@ -584,7 +586,7 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
     <div class="top-picks">
       <div class="pick-card">
         <div class="pick-top"><div class="pick-num">1</div><img class="pick-logo" src="Logos/mondayCRM.png" alt="monday CRM logo" loading="lazy" onerror="this.style.display='none'"></div>
-        <h3>monday CRM</h3>
+        <h3 class="sr">monday CRM</h3>
         <div class="pick-meta"><div>Best for: customization</div><div>From $12 per seat/mo</div></div>
         <p>Basic, Standard and Pro plans built on configurable boards, with dashboards, automations and quotes and invoices. Pro adds sequences and mass email.</p>
         <div class="pros-cons">
@@ -594,7 +596,7 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
       </div>
       <div class="pick-card">
         <div class="pick-top"><div class="pick-num">2</div><img class="pick-logo" src="Logos/HubSpot.png" alt="HubSpot logo" loading="lazy" onerror="this.style.display='none'"></div>
-        <h3>HubSpot</h3>
+        <h3 class="sr">HubSpot</h3>
         <div class="pick-meta"><div>Best for: free start</div><div>Free; paid from $9 per seat/mo</div></div>
         <p>A free plan for up to 2 users, Starter for small teams and Professional with sequences, forecasting and up to 300 workflows.</p>
         <div class="pros-cons">
@@ -604,7 +606,7 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
       </div>
       <div class="pick-card">
         <div class="pick-top"><div class="pick-num">3</div><img class="pick-logo" src="Logos/HoneyBook.png" alt="HoneyBook logo" loading="lazy" onerror="this.style.display='none'"></div>
-        <h3>HoneyBook</h3>
+        <h3 class="sr">HoneyBook</h3>
         <div class="pick-meta"><div>Best for: service businesses</div><div>From $29/mo</div></div>
         <p>Combines CRM, invoicing, contracts and scheduling for small service businesses, with a 7-day trial.</p>
         <div class="pros-cons">

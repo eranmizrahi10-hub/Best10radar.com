@@ -257,6 +257,8 @@
   .pick-top{display:flex;flex-direction:row-reverse;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
   .pick-top .pick-num{margin:0}
   .pick-logo{height:40px;max-width:150px;object-fit:contain;object-position:left center;display:block}
+  .pick-card h3.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;margin:0;padding:0}
+  .pick-card .pick-meta{margin-top:0}
 </style>
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <style id="mnav">
@@ -631,7 +633,7 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
     <div class="top-picks">
       <div class="pick-card">
         <div class="pick-top"><div class="pick-num">1</div><img class="pick-logo" src="Logos/mondaycom.png" alt="monday.com AI logo" loading="lazy" onerror="this.style.display='none'"></div>
-        <h3>monday.com AI</h3>
+        <h3 class="sr">monday.com AI</h3>
         <div class="pick-meta"><div>Best for: AI agents on business data</div><div>From $9 per seat/mo</div></div>
         <p>A work platform with AI Sidekick, AI Blocks, AI Notetaker and a no-code agent builder, all drawing on a monthly credit pool.</p>
         <div class="pros-cons">
@@ -641,7 +643,7 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
       </div>
       <div class="pick-card">
         <div class="pick-top"><div class="pick-num">2</div><img class="pick-logo" src="Logos/HubSpot.png" alt="HubSpot logo" loading="lazy" onerror="this.style.display='none'"></div>
-        <h3>HubSpot</h3>
+        <h3 class="sr">HubSpot</h3>
         <div class="pick-meta"><div>Best for: teams in HubSpot</div><div>Free; Starter from $9 per seat/mo</div></div>
         <p>AI built into the CRM across marketing, sales and service, with agents that use monthly credits.</p>
         <div class="pros-cons">
@@ -651,7 +653,7 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
       </div>
       <div class="pick-card">
         <div class="pick-top"><div class="pick-num">3</div><img class="pick-logo" src="Logos/Wrike.png" alt="Wrike logo" loading="lazy" onerror="this.style.display='none'"></div>
-        <h3>Wrike</h3>
+        <h3 class="sr">Wrike</h3>
         <div class="pick-meta"><div>Best for: AI project management</div><div>From $10 per user/mo</div></div>
         <p>Team includes AI Essentials such as content editing and automation suggestions, while Business and above add AI Elite actions and agents.</p>
         <div class="pros-cons">

@@ -257,6 +257,8 @@
   .pick-top{display:flex;flex-direction:row-reverse;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
   .pick-top .pick-num{margin:0}
   .pick-logo{height:40px;max-width:150px;object-fit:contain;object-position:left center;display:block}
+  .pick-card h3.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;margin:0;padding:0}
+  .pick-card .pick-meta{margin-top:0}
 </style>
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <style id="mnav">
@@ -584,7 +586,7 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
     <div class="top-picks">
       <div class="pick-card">
         <div class="pick-top"><div class="pick-num">1</div><img class="pick-logo" src="Logos/mondaycom.png" alt="monday.com logo" loading="lazy" onerror="this.style.display='none'"></div>
-        <h3>monday.com</h3>
+        <h3 class="sr">monday.com</h3>
         <div class="pick-meta"><div>Best for: visual workflows</div><div>From $9 per seat/mo</div></div>
         <p>A free plan plus Basic, Standard and Pro, with timeline and Gantt views, automations and AI Sidekick on paid plans.</p>
         <div class="pros-cons">
@@ -594,7 +596,7 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
       </div>
       <div class="pick-card">
         <div class="pick-top"><div class="pick-num">2</div><img class="pick-logo" src="Logos/Wrike.png" alt="Wrike logo" loading="lazy" onerror="this.style.display='none'"></div>
-        <h3>Wrike</h3>
+        <h3 class="sr">Wrike</h3>
         <div class="pick-meta"><div>Best for: larger organizations</div><div>From $10 per user/mo</div></div>
         <p>Free, Team and Business plans, with Pinnacle and Enterprise for large organizations, plus a wide integration list.</p>
         <div class="pros-cons">
@@ -604,7 +606,7 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
       </div>
       <div class="pick-card">
         <div class="pick-top"><div class="pick-num">3</div><img class="pick-logo" src="Logos/ClickUp.png" alt="ClickUp logo" loading="lazy" onerror="this.style.display='none'"></div>
-        <h3>ClickUp</h3>
+        <h3 class="sr">ClickUp</h3>
         <div class="pick-meta"><div>Best for: flexibility</div><div>From $7 per user/mo</div></div>
         <p>A Free Forever plan with unlimited users and tasks, then Unlimited and Business plans with dashboards, Gantt charts and more automations.</p>
         <div class="pros-cons">
