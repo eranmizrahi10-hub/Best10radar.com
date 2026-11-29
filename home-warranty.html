@@ -262,7 +262,6 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
   <div class="wrap">
     <div class="hero-meta">
       <span class="badge-updated" id="updated-badge"><i></i><span id="updated-text">Updated November 2026</span></span>
-      <span class="badge-loc" id="loc-badge" hidden><span id="loc-text"></span></span>
     </div>
     <h1>Best Home Warranty Companies of 2026<span id="h1-city"></span></h1>
     <p class="lede">Repair or replace broken appliances and home systems for a flat service fee. We lined up six companies on plans, prices, repair guarantees and where they operate.</p>
@@ -690,10 +689,7 @@ const LAST_UPDATED = "2026-11";
 
   function show(city, region){
     if(!city) return;
-    var label = region ? city + ", " + region : city;
     document.getElementById("h1-city").textContent = " in " + city;
-    document.getElementById("loc-text").textContent = "Showing results for " + label;
-    document.getElementById("loc-badge").hidden = false;
     document.title = "Best Home Warranty Companies of 2026 in " + city + " | Best Radar";
   }
   var cached = null;
@@ -701,16 +697,16 @@ const LAST_UPDATED = "2026-11";
   if(cached && cached.city){ show(cached.city, cached.region); return; }
 
   function save(c, r){ try{ sessionStorage.setItem("geo", JSON.stringify({city:c, region:r})); }catch(e){} }
-  fetch("https://ipwho.is/?fields=success,city,region_code")
+  fetch("https://ipwho.is/?fields=success,city,region_code,country_code")
     .then(function(r){ return r.json(); })
     .then(function(j){
-      if(j && j.success && j.city){ save(j.city, j.region_code); show(j.city, j.region_code); }
+      if(j && j.success && j.city){ if(j.country_code==="US"){ save(j.city, j.region_code); show(j.city, j.region_code); } }
       else throw new Error("no city");
     })
     .catch(function(){
       fetch("https://ipapi.co/json/")
         .then(function(r){ return r.json(); })
-        .then(function(j){ if(j && j.city){ save(j.city, j.region_code); show(j.city, j.region_code); } })
+        .then(function(j){ if(j && j.city){ if(j.country_code==="US"){ save(j.city, j.region_code); show(j.city, j.region_code); } } })
         .catch(function(){});
     });
 })();
