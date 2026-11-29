@@ -243,6 +243,16 @@
   .ad-disc button:hover{background:rgba(111,208,140,.22)}
   .ad-disc{font-size:12px}
   @media (max-width:420px){.hero-meta{gap:8px}.hero-meta .badge-updated,.ad-disc button{font-size:11px;padding:3px 8px;letter-spacing:.1px;gap:5px}.ad-disc svg{width:13px;height:13px}}
+  /* t10 meta row */
+  .hero-meta{justify-content:space-between;gap:8px 12px}
+  .hero-meta .badge-updated,.ad-disc button{background:rgba(255,255,255,.13);color:#fff;border:0;border-radius:4px;padding:7px 13px;font-size:14px;font-weight:400;letter-spacing:0;gap:8px;line-height:1.3;backdrop-filter:blur(2px)}
+  .hero-meta .badge-updated b{font-weight:700}
+  .hero-meta .badge-updated svg{flex:none}
+  .ad-disc button{text-decoration:underline;text-decoration-color:rgba(255,255,255,.7);text-underline-offset:3px;flex-direction:row-reverse}
+  .ad-disc button:hover{background:rgba(255,255,255,.2)}
+  .ad-tip{left:auto;right:0}
+  @media (max-width:600px){.ad-tip{left:0;right:0}}
+  @media (max-width:420px){.hero-meta{gap:6px}.hero-meta .badge-updated,.ad-disc button{font-size:12px;padding:6px 8px;gap:5px}.hero-meta .badge-updated svg,.ad-disc svg{width:14px;height:14px}}
 </style>
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <style id="mnav">
@@ -278,7 +288,7 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
 <div class="hero">
   <div class="wrap">
     <div class="hero-meta">
-      <span class="badge-updated" id="updated-badge"><i></i><span id="updated-text">Updated November 2026</span></span>
+      <span class="badge-updated" id="updated-badge"><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#fff"/><path d="M5.6 10.2l3 3 5.8-6" fill="none" stroke="#2a2f33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="updated-text">Last Updated: <b>Nov 2026</b></span></span>
       <span class="ad-disc"><button type="button" aria-expanded="false" aria-describedby="ad-tip"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="8" cy="8" r="6.6"/><path d="M8 7.2v4M8 4.6v.1" stroke-linecap="round"/></svg>Advertising Disclosure</button><span class="ad-tip" id="ad-tip" role="tooltip">We may earn a commission when you buy through links on this page, at no extra cost to you. Our scores and descriptions are our own assessment. <a href="about.html#disclosure">Read the full disclosure</a></span></span>
     </div>
     <h1>Best CRM Software of 2026<span id="h1-city"></span></h1>
@@ -620,8 +630,7 @@ const LAST_UPDATED = "2026-11";
   try{
     var parts = LAST_UPDATED.split("-");
     var d = new Date(Date.UTC(+parts[0], +parts[1]-1, 1));
-    var txt = "Updated " + d.toLocaleString("en-US",{month:"long",year:"numeric",timeZone:"UTC"});
-    document.getElementById("updated-text").textContent = txt;
+    document.getElementById("updated-text").innerHTML = "Last Updated: <b>" + d.toLocaleString("en-US",{month:"short",year:"numeric",timeZone:"UTC"}) + "</b>";
   }catch(e){}
 
   function show(city, region){
