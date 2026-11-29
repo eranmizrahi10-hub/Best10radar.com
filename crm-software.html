@@ -168,7 +168,8 @@
   .cmp-table thead th{padding:16px 10px 14px;border-bottom:1px solid var(--line);}
   .cmp-table col.c-data{min-width:150px;}
   .cmp-head-logo{height:52px;display:flex;align-items:center;justify-content:center;margin-bottom:8px;}
-  .cmp-head-logo .prov-logo{object-position:center;max-width:140px;}
+  .cmp-head-logo{width:100%;min-width:0;overflow:hidden;}
+  .cmp-head-logo .prov-logo{object-position:center;max-width:100%;max-height:44px;min-width:0;}
   .cmp-head-name{font-family:'Newsreader',serif;font-weight:600;font-size:16px;}
   .cmp-score{font-family:'IBM Plex Sans',sans-serif;font-weight:600;font-size:26px;letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1;margin-bottom:2px;}
   .cmp-table .stars{font-size:13px;margin:2px 0 10px;}
@@ -757,7 +758,7 @@ const HERO_IMAGE = "";
 
   /* ===== COMPARISON TABLE — edit the values here. "yes" and "no" render as a check or a cross; any other text shows as written ===== */
   var COMPARE_ORDER = ["monday CRM","HubSpot","HoneyBook","Capsule"];
-  var COMPARE_DEFAULT = ["monday CRM","HubSpot","HoneyBook","Capsule"];
+  var COMPARE_DEFAULT = ["monday CRM","HubSpot"];
   var COMPARE_ROWS = [
     {label:"Plans", v:{"monday CRM":"Basic, Standard, Pro, Ultimate","HubSpot":"Free, Starter, Professional, Enterprise","HoneyBook":"Starter, Essentials, Premium","Capsule":"Free, Starter, Growth, Advanced, Ultimate"}},
     {label:"Reported starting price", v:{"monday CRM":"$12 per seat/mo (annual)","HubSpot":"$9 per seat/mo (annual)","HoneyBook":"$29/mo (annual)","Capsule":"See provider (paid plans)"}},

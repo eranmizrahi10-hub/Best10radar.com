@@ -167,7 +167,8 @@
   .cmp-table thead th{padding:16px 10px 14px;border-bottom:1px solid var(--line);}
   .cmp-table col.c-data{min-width:150px;}
   .cmp-head-logo{height:52px;display:flex;align-items:center;justify-content:center;margin-bottom:8px;}
-  .cmp-head-logo .prov-logo{object-position:center;max-width:140px;}
+  .cmp-head-logo{width:100%;min-width:0;overflow:hidden;}
+  .cmp-head-logo .prov-logo{object-position:center;max-width:100%;max-height:44px;min-width:0;}
   .cmp-head-name{font-family:'Newsreader',serif;font-weight:600;font-size:16px;}
   .cmp-score{font-family:'IBM Plex Sans',sans-serif;font-weight:600;font-size:26px;letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1;margin-bottom:2px;}
   .cmp-table .stars{font-size:13px;margin:2px 0 10px;}
@@ -930,7 +931,7 @@ const HERO_IMAGE = "";
 
   /* ===== COMPARISON TABLE — edit the values here. "yes" and "no" render as a check or a cross; any other text shows as written ===== */
   var COMPARE_ORDER = ["ADT","Vivint","Brinks Home","SimpliSafe","Cove","ADT Blu","Frontpoint Security"];
-  var COMPARE_DEFAULT = ["ADT","Vivint","Cove","SimpliSafe"];
+  var COMPARE_DEFAULT = ["ADT","Vivint"];
   var COMPARE_ROWS = [
     {label:"Professional installation", v:{"ADT":"yes","Vivint":"yes","Brinks Home":"yes","SimpliSafe":"Optional","Cove":"Optional","ADT Blu":"no","Frontpoint Security":"no"}},
     {label:"Self-install (DIY)", v:{"ADT":"With ADT Blu","Vivint":"no","Brinks Home":"no","SimpliSafe":"yes","Cove":"yes","ADT Blu":"yes","Frontpoint Security":"yes"}},
