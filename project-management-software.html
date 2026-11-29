@@ -259,6 +259,7 @@
   .pick-logo{height:40px;max-width:150px;object-fit:contain;object-position:left center;display:block}
   .pick-card h3.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;margin:0;padding:0}
   .pick-card .pick-meta{margin-top:0}
+  .cmp-table td,.cmp-table th{overflow-wrap:anywhere}
 </style>
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <style id="mnav">
@@ -876,9 +877,11 @@ const HERO_IMAGE = "";
       var cols = COMPARE_ORDER.filter(function(n){ return selected.indexOf(n) > -1; });
       table.innerHTML = "";
       var cg = el("colgroup");
-      cg.appendChild(el("col"));
-      cols.forEach(function(){ cg.appendChild(el("col","c-data")); });
+      var mob = window.matchMedia("(max-width:600px)").matches, lw = mob ? 104 : 150, dw = mob ? 138 : 150;
+      var c0 = el("col"); c0.style.width = lw + "px"; cg.appendChild(c0);
+      cols.forEach(function(){ var c = el("col","c-data"); c.style.width = dw + "px"; cg.appendChild(c); });
       table.appendChild(cg);
+      table.style.minWidth = (lw + dw * cols.length) + "px";
 
       var thead = el("thead"), hr = el("tr");
       hr.appendChild(el("th","cmp-label",""));
