@@ -659,10 +659,10 @@ const LAST_UPDATED = "2026-11";
     document.title = "Best Business AI Tools of 2026 in " + city + " | Best Radar";
   }
   var cached = null;
-  try{ cached = JSON.parse(sessionStorage.getItem("geo") || "null"); }catch(e){}
+  try{ cached = JSON.parse(sessionStorage.getItem("geo2") || "null"); }catch(e){}
   if(cached && cached.city){ show(cached.city, cached.region); return; }
 
-  function save(c, r){ try{ sessionStorage.setItem("geo", JSON.stringify({city:c, region:r})); }catch(e){} }
+  function save(c, r){ try{ sessionStorage.setItem("geo2", JSON.stringify({city:c, region:r})); }catch(e){} }
   fetch("https://ipwho.is/?fields=success,city,region_code,country_code")
     .then(function(r){ return r.json(); })
     .then(function(j){
