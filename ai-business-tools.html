@@ -229,6 +229,15 @@
   @media (max-width:560px){.list-card,.list-card.top{grid-template-columns:1fr;padding:50px 22px 18px;}}
   .rv-link{display:block;margin-top:8px;font-size:13px;color:#8A2F28;text-align:center}
   @media (max-width:560px){.list-card .score-col{flex-wrap:wrap}.list-card .rv-link{flex:0 0 100%;order:9;margin:2px 0 0;text-align:center}}
+  /* ad-disclosure */
+  .hero-meta{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px;}
+  .ad-disc{position:relative;display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:#fff;}
+  .ad-disc button{font:inherit;background:none;border:0;padding:0;margin:0;cursor:pointer;color:#fff;display:inline-flex;align-items:center;gap:6px;text-decoration:underline;text-decoration-color:rgba(255,255,255,.45);text-underline-offset:3px;}
+  .ad-disc svg{flex:none}
+  .ad-tip{position:absolute;top:calc(100% + 10px);left:0;width:300px;max-width:82vw;background:#fff;color:#10161C;font-size:13px;line-height:1.5;padding:12px 14px;border-radius:10px;box-shadow:0 8px 28px rgba(0,0,0,.35);z-index:30;visibility:hidden;opacity:0;transform:translateY(-4px);transition:opacity .15s,transform .15s,visibility 0s .15s;text-align:left}
+  @media (max-width:600px){.hero-meta{position:relative}.ad-disc{position:static}.ad-tip{left:0;right:0;width:auto;max-width:none}}
+  .ad-tip a{color:#B8433A;font-weight:600}
+  .ad-disc.open .ad-tip,.ad-disc:hover .ad-tip,.ad-disc:focus-within .ad-tip{visibility:visible;opacity:1;transform:none;transition:opacity .15s,transform .15s}
 </style>
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <style id="mnav">
@@ -258,7 +267,6 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
 </head>
 <body>
 
-<div class="disclosure">We may earn a commission when you buy through links on this page — <a href="about.html#disclosure" style="color:#F0B25A">Advertising Disclosure</a></div>
 
 <header class="site"><div class="nav"><div class="brand"><a href="categories.html" aria-label="Best Radar home"><svg class="logo-mark" viewBox="0 0 40 40" width="34" height="34" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#E1962E"/><circle cx="20" cy="20" r="12" fill="none" stroke="#10161C" stroke-width="2.2"/><circle cx="20" cy="20" r="5" fill="none" stroke="#10161C" stroke-width="2.2"/><path d="M20 20L31 9" stroke="#10161C" stroke-width="2.8" stroke-linecap="round"/><circle cx="29.5" cy="26" r="2.7" fill="#fff"/></svg><span class="logo-text">Best<span>Radar</span></span></a></div><button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mnav-links"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M3 6h20M3 13h20M3 20h20"/></svg></button><nav class="links" id="mnav-links" aria-label="Main"><button class="mclose" aria-label="Close menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 4l16 16M20 4L4 20"/></svg></button><a href="#compare">Compare</a><a href="ai-business-tools-reviews.html">Reviews</a><a href="categories.html">Categories</a><a href="about.html">About us</a></nav></div></header><div class="mscrim"></div><div class="mscrim"></div><div class="mscrim"></div><div class="mscrim"></div><div class="mscrim"></div><div class="mscrim"></div><div class="mscrim"></div><div class="mscrim"></div>
 
@@ -266,6 +274,7 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
   <div class="wrap">
     <div class="hero-meta">
       <span class="badge-updated" id="updated-badge"><i></i><span id="updated-text">Updated November 2026</span></span>
+      <span class="ad-disc"><button type="button" aria-expanded="false" aria-describedby="ad-tip"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="8" cy="8" r="6.6"/><path d="M8 7.2v4M8 4.6v.1" stroke-linecap="round"/></svg>Advertising Disclosure</button><span class="ad-tip" id="ad-tip" role="tooltip">We may earn a commission when you buy through links on this page, at no extra cost to you. Our scores and descriptions are our own assessment. <a href="about.html#disclosure">Read the full disclosure</a></span></span>
     </div>
     <h1>Best Business AI Tools of 2026<span id="h1-city"></span></h1>
     <p class="lede">AI for everyday work, from project agents to app builders and meeting notes. We compared six tools on pricing, free plans, usage limits and who each one fits.</p>
@@ -962,5 +971,6 @@ const HERO_IMAGE = "";
 </script>
 
 <script id="mnavjs">(function(){var n=document.getElementById("mnav-links"),s=document.querySelector(".mscrim"),b=document.querySelector(".burger");if(!n||!b)return;function o(v){n.classList.toggle("open",v);s.classList.toggle("open",v);b.setAttribute("aria-expanded",v);document.body.style.overflow=v?"hidden":""}b.addEventListener("click",function(){o(true)});s.addEventListener("click",function(){o(false)});n.querySelector(".mclose").addEventListener("click",function(){o(false)});n.addEventListener("click",function(e){if(e.target.tagName==="A")o(false)});document.addEventListener("keydown",function(e){if(e.key==="Escape")o(false)});})();</script>
+<script id="adjs">(function(){var d=document.querySelector(".ad-disc");if(!d)return;var b=d.querySelector("button");b.addEventListener("click",function(e){e.stopPropagation();var o=d.classList.toggle("open");b.setAttribute("aria-expanded",o)});document.addEventListener("click",function(e){if(!d.contains(e.target)){d.classList.remove("open");b.setAttribute("aria-expanded",false)}});document.addEventListener("keydown",function(e){if(e.key==="Escape")d.classList.remove("open")});})();</script>
 </body>
 </html>
