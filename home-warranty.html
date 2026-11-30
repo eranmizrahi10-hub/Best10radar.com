@@ -129,8 +129,8 @@
   .show-more-summary{text-align:center;list-style:none;cursor:pointer;display:table;margin:6px auto;border:1px solid var(--line);border-radius:20px;padding:8px 20px;font-size:14px;color:var(--ink-soft);background:var(--card);}
   .show-more-summary::-webkit-details-marker{display:none;}
 
-  .pop-card{background:var(--card);border:2px solid var(--amber);border-radius:var(--radius);overflow:hidden;max-width:560px;margin:0 auto;}
-  .pop-head{background:var(--ink);color:#F0B25A;text-align:center;font-family:'Newsreader',serif;font-weight:600;font-size:18px;letter-spacing:.3px;padding:10px;}
+  .pop-card{background:var(--card);border:2px solid #0B5F5E;box-shadow:0 6px 20px rgba(0,60,60,.16);border-radius:var(--radius);overflow:hidden;max-width:560px;margin:0 auto;}
+  .pop-head{background:#0B5F5E;color:#fff;text-align:center;font-family:'Newsreader',serif;font-weight:600;font-size:18px;letter-spacing:.3px;padding:10px;}
   .pop-body{padding:16px 20px 18px;}
   .pop-top{display:flex;justify-content:space-between;align-items:center;}
   .pop-brand{display:flex;align-items:center;gap:10px;font-family:'Newsreader',serif;font-size:22px;font-weight:600;}
@@ -139,14 +139,15 @@
   .pop-num{font-family:'IBM Plex Sans',sans-serif;font-size:36px;font-weight:600;letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1;}
   .pop-score .stars{font-size:16px;margin:4px 0 2px;}
   .pop-label{font-size:12px;color:var(--muted);}
-  .pop-review{display:inline-block;margin:10px 0 6px;color:var(--red-dark);font-weight:500;font-size:14px;text-decoration:none;border-bottom:1px solid currentColor;}
+  .pop-review{display:inline-block;margin:10px 0 6px;color:#0B5F5E;font-weight:600;font-size:14.5px;text-decoration:none;border-bottom:2px solid rgba(14,124,123,.35);}
   .pop-title{font-family:'Newsreader',serif;font-weight:600;font-size:18px;margin-bottom:8px;line-height:1.3;}
   .pop-checks{list-style:none;margin:0 0 14px;padding:0;}
   .pop-checks li{position:relative;padding-left:16px;font-size:13.5px;margin-bottom:3px;color:var(--ink-soft);line-height:1.45;}
   .pop-checks li::before{content:"\2014";position:absolute;left:0;color:var(--green-dark);}
   .pop-btns{display:flex;gap:10px;}
-  .pop-btn{flex:1;text-align:center;padding:9px 12px;border-radius:8px;font-weight:600;font-size:14px;text-decoration:none;border:2px solid #0E7C7B;}
+  .pop-btn{flex:1;text-align:center;padding:13px 12px;font-size:16px !important;border-radius:8px;font-weight:600;font-size:14px;text-decoration:none;border:2px solid #0E7C7B;}
   .pop-btn.outline{color:#0E7C7B;background:var(--card);}
+  .pop-btn.fill::after{content:" \2192"}
   .pop-btn.fill{background:#0E7C7B;color:#fff;box-shadow:0 2px 0 rgba(0,60,60,.25);}
   .pop-foot{background:var(--paper);text-align:center;font-size:12px;color:var(--muted);padding:8px 12px;border-top:1px solid var(--line);}
 
@@ -550,7 +551,6 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
           <li>Available in 49 states (not Washington)</li>
         </ul>
         <div class="pop-btns">
-          <a class="pop-btn outline" href="#">Visit site</a>
           <a class="pop-btn fill" href="#">Get a free quote</a>
         </div>
       </div>
