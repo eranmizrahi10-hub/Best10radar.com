@@ -1004,6 +1004,7 @@ const HERO_IMAGE = "";
     {label:"Professional monitoring", v:{"ADT":"yes","Vivint":"yes","Brinks Home":"yes","SimpliSafe":"Optional","Cove":"yes","ADT Blu":"Optional","Frontpoint Security":"yes"}}
   ];
 
+  window.COMPARE_ROWS = COMPARE_ROWS; window.LOGOS = LOGOS; window.AFFILIATE_LINKS = AFFILIATE_LINKS;
   (function(){
     var table = document.getElementById("cmp-table");
     var picker = document.getElementById("cmp-picker");
@@ -1142,5 +1143,33 @@ const HERO_IMAGE = "";
 
 <script id="adjs">(function(){var d=document.querySelector(".ad-disc");if(!d)return;var b=d.querySelector("button");b.addEventListener("click",function(e){e.stopPropagation();var o=d.classList.toggle("open");b.setAttribute("aria-expanded",o)});document.addEventListener("click",function(e){if(!d.contains(e.target)){d.classList.remove("open");b.setAttribute("aria-expanded",false)}});document.addEventListener("keydown",function(e){if(e.key==="Escape")d.classList.remove("open")});})();</script>
 <script id="mnavjs">(function(){var n=document.getElementById("mnav-links"),s=document.querySelector(".mscrim"),b=document.querySelector(".burger");if(!n||!b)return;function o(v){n.classList.toggle("open",v);s.classList.toggle("open",v);b.setAttribute("aria-expanded",v);document.body.style.overflow=v?"hidden":""}b.addEventListener("click",function(){o(true)});s.addEventListener("click",function(){o(false)});n.querySelector(".mclose").addEventListener("click",function(){o(false)});n.addEventListener("click",function(e){if(e.target.tagName==="A")o(false)});document.addEventListener("keydown",function(e){if(e.key==="Escape")o(false)});})();</script>
+<script>
+window.ADVISOR={
+  title:"Not sure which one fits?",sub:"Answer 4 quick questions and we\u2019ll point you to the best match.",
+  after:2,
+  order:["ADT","Vivint","Brinks Home","SimpliSafe","Cove","ADT Blu","Frontpoint Security"],
+  scores:{"ADT":9.8,"Vivint":9.3,"Brinks Home":9.1,"SimpliSafe":8.9,"Cove":8.6,"ADT Blu":8.1,"Frontpoint Security":8.0},
+  questions:[
+   {q:"What kind of home are you protecting?",opts:[
+     {t:"A house",s:{"ADT":1,"Vivint":1,"Brinks Home":1}},
+     {t:"An apartment or rental",s:{"SimpliSafe":2,"Cove":2,"ADT Blu":2,"Frontpoint Security":1}}]},
+   {q:"How would you like to set it up?",opts:[
+     {t:"Professional installation",s:{"ADT":3,"Vivint":3,"Brinks Home":3,"SimpliSafe":1,"Cove":1}},
+     {t:"DIY, I\u2019ll do it myself",s:{"SimpliSafe":3,"Cove":3,"ADT Blu":3,"Frontpoint Security":3,"ADT":1}},
+     {t:"No preference",s:{"ADT":1,"ADT Blu":1,"SimpliSafe":1}}]},
+   {q:"How do you feel about a long-term contract?",opts:[
+     {t:"No contract, please",s:{"SimpliSafe":3,"Cove":3,"ADT Blu":3,"Frontpoint Security":3}},
+     {t:"Fine if it saves money",s:{"ADT":2,"Vivint":2,"Brinks Home":2}}]},
+   {q:"What matters most to you?",opts:[
+     {t:"Lowest monthly price",s:{"SimpliSafe":3,"Cove":3,"Vivint":2,"ADT Blu":2}},
+     {t:"Smart home features",s:{"Vivint":3,"ADT":2,"Brinks Home":2,"ADT Blu":2,"Frontpoint Security":2}},
+     {t:"A trusted nationwide brand",s:{"ADT":3,"Brinks Home":1,"Vivint":1}},
+     {t:"A long time to try it risk-free",s:{"ADT":3,"SimpliSafe":2,"Cove":2}}]}
+  ],
+  why:{"ADT":"Long-established provider with a nationwide monitoring network.","Vivint":"Built-in smart home automation, professionally installed.","Brinks Home":"Professionally installed, all-in-one smart home hub.","SimpliSafe":"Self-install kits with optional professional monitoring.","Cove":"Budget-friendly DIY security on month-to-month plans.","ADT Blu":"ADT\u2019s self-setup line, backed by professional monitoring.","Frontpoint Security":"DIY systems with AI-enhanced cameras and 24/7 monitoring."},
+  facts:[{label:"Pro monitoring from",text:"Professional monitoring from {v}"},{label:"Minimum contract length",text:"Contract: {v}"},{label:"Money-back guarantee",text:"Money-back guarantee: {v}"}]
+};
+</script>
+<script src="advisor.js" defer></script>
 </body>
 </html>
