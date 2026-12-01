@@ -12,5 +12,5 @@ window.PHONES = window.PHONES || {"ADT":"","Vivint":""};
     var cta=c.querySelector('a.cta'); if(cta){cta.insertAdjacentElement('afterend',link('call-link',num));var sc=c.querySelector('.score-col');if(sc)sc.classList.add('has-call')}
   });
   var pop=document.querySelector('.pop-card .pop-brand span'), pb=document.querySelector('.pop-btns');
-  if(pop&&pb&&P[pop.textContent.trim()]) pb.insertBefore(link('pop-call',P[pop.textContent.trim()]),pb.firstChild);
+  if(pop&&pb&&P[pop.textContent.trim()]) pb.appendChild(link('pop-call',P[pop.textContent.trim()]));
 })();
