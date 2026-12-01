@@ -311,15 +311,14 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
   /* card bottom layout */
   .list-card .score{font-size:34px;font-weight:700}
   @media (max-width:560px){
-    .list-card .score-col{display:grid;grid-template-columns:1fr minmax(0,54%);column-gap:14px;text-align:left;align-items:center;justify-items:start}
+    .list-card .score-col{display:grid;grid-template-columns:1fr 1fr;column-gap:10px;row-gap:0;text-align:left;align-items:center;justify-items:start}
     .list-card .score{grid-column:1;grid-row:1;font-size:38px;flex:none}
     .list-card .stars{grid-column:1;grid-row:2;margin:2px 0 0}
     .list-card .score-label{grid-column:1;grid-row:3;margin:2px 0 0;flex:none;font-size:12px}
-    .list-card .rv-link{grid-column:1;grid-row:4;order:0;margin:6px 0 0;text-align:left;flex:none;font-size:13.5px}
-    .list-card .score-col{grid-template-rows:repeat(4,auto);row-gap:0}
-    .list-card .cta{grid-column:2;grid-row:1 / span 4;align-self:center;justify-self:stretch;text-align:center;padding:13px 10px;font-size:15px}
-    .list-card .score-col.has-call .cta{grid-row:1 / span 2;align-self:end;display:flex;align-items:center;justify-content:center;padding:0 10px;height:50px;margin-bottom:5px}
-    .list-card .score-col.has-call .call-link{grid-column:2;grid-row:3 / span 2;align-self:start;justify-self:stretch;margin:5px 0 0;font-size:14px;height:50px;box-sizing:border-box}
+    .list-card .rv-link{grid-column:2;grid-row:1 / span 3;order:0;margin:0;text-align:right;justify-self:end;align-self:center;flex:none;font-size:14px}
+    .list-card .cta{grid-column:1 / -1;grid-row:4;justify-self:stretch;text-align:center;margin-top:12px;height:48px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;padding:0 10px;font-size:15px}
+    .list-card .score-col.has-call .cta{grid-column:1;grid-row:4}
+    .list-card .score-col.has-call .call-link{grid-column:2;grid-row:4;justify-self:stretch;margin:12px 0 0;font-size:14px;height:48px;box-sizing:border-box;padding:0 6px}
   }
 </style>
 </head>
