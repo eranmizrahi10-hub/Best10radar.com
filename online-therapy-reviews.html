@@ -122,6 +122,33 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
   header.site .back{color:#2A333B}
   /* no horizontal sway */
   html,body{overflow-x:clip;max-width:100%;overscroll-behavior-x:none}
+  /* desktop layout */
+  @media (min-width:1100px){
+    .wrap{max-width:1180px}
+    .hero h1{font-size:50px}
+    .picks{grid-template-columns:repeat(3,1fr)}
+    section#compare>.wrap,section#comparison>.wrap{padding-left:24px;padding-right:24px}
+    .list-card,.list-card.top{grid-template-columns:1fr 250px;column-gap:0;padding:46px 0 24px 32px;align-items:stretch}
+    .list-card>div:not(.rank):not(.score-col){display:grid;grid-template-columns:240px 1fr;column-gap:40px;align-content:start;padding-right:32px}
+    .list-card .prov-head{grid-column:1;grid-row:1;margin-bottom:6px}
+    .list-card .prov-tag{grid-column:1;grid-row:2;font-size:14px;line-height:1.45}
+    .list-card .prov-reviews{grid-column:1;grid-row:3;font-size:13px;margin-top:6px}
+    .list-card ul.perks{grid-column:2;grid-row:1 / span 4;align-self:center}
+    .list-card ul.perks li{font-size:14.5px;margin-bottom:6px;line-height:1.5}
+    .list-card .score-col{border-left:1px solid var(--line);padding:0 28px;display:flex;flex-direction:column;align-items:stretch;justify-content:center;text-align:center;min-width:0}
+    .list-card .score{font-size:36px;font-weight:700}
+    .list-card .score-col .stars{align-self:center}
+    .list-card .score-label{font-size:13px;margin-bottom:12px}
+    .list-card .score-col .cta,.list-card .score-col .call-link{display:flex;align-items:center;justify-content:center;width:100%;height:40px;box-sizing:border-box;font-size:14.5px;margin:0 0 8px;padding:0 12px;max-width:none}
+    .list-card ul.perks li{padding-left:20px}
+    .list-card ul.perks li::before{left:2px}
+    .list-card .score-label{margin-bottom:10px}
+    .list-card .score-col .call-status{margin:-2px 0 8px}
+    .list-card .rv-link{font-size:14px;margin-top:2px}
+    .pop-card{max-width:900px}
+    .top2-grid{max-width:900px;gap:24px}
+    .t2-cta,table.compare .cta{max-width:240px}
+  }
 </style>
 </head>
 <body>
