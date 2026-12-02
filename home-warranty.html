@@ -67,6 +67,7 @@
   .hero-chips span{font-size:12.5px;color:#E9E6D8;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);padding:5px 12px;border-radius:20px;}
   .hero-art{position:absolute;right:max(0px,calc(50% - 560px));top:50%;transform:translateY(-50%);width:250px;max-width:34%;z-index:1;pointer-events:none;}
   .hero-art svg{width:100%;height:auto;display:block;}
+  @media (max-width:1099px){.hero-art{display:none;}}
   .sig{transform-origin:210px 150px;animation:sig 3.2s ease-out infinite;opacity:0;}
   .sig.s2{animation-delay:1.05s;}
   .sig.s3{animation-delay:2.1s;}
@@ -358,7 +359,7 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
   /* star on first badge */
   .list-card.top>.pick-tag::before{content:"\2605";margin-right:6px;font-size:1em;line-height:1}
   /* desktop layout */
-  @media (min-width:1100px){
+  @media (min-width:960px){
     .wrap{max-width:1180px}
     .hero h1{font-size:50px}
     .picks{grid-template-columns:repeat(3,1fr)}
