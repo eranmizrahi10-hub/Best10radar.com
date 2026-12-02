@@ -920,6 +920,7 @@ const HERO_IMAGE = "";
     {label:"Identity protection", v:{"McAfee":"Plan-dependent","Avast":"Check plan","Norton":"Plan-dependent","Guardio":"Check plan","TotalAV":"Check plan","Bitdefender":"Check plan"}},
     {label:"Best for", v:{"McAfee":"Multi-device households","Avast":"Basic protection","Norton":"Established suite","Guardio":"Browser protection","TotalAV":"Budget-minded users","Bitdefender":"Advanced protection"}}
   ];
+  window.COMPARE_ROWS = COMPARE_ROWS; window.LOGOS = LOGOS; window.AFFILIATE_LINKS = AFFILIATE_LINKS;
 
   (function(){
     var table = document.getElementById("cmp-table");
@@ -1059,5 +1060,34 @@ const HERO_IMAGE = "";
 
 <script id="adjs">(function(){var d=document.querySelector(".ad-disc");if(!d)return;var b=d.querySelector("button");b.addEventListener("click",function(e){e.stopPropagation();var o=d.classList.toggle("open");b.setAttribute("aria-expanded",o)});document.addEventListener("click",function(e){if(!d.contains(e.target)){d.classList.remove("open");b.setAttribute("aria-expanded",false)}});document.addEventListener("keydown",function(e){if(e.key==="Escape")d.classList.remove("open")});})();</script>
 <script id="mnavjs">(function(){var n=document.getElementById("mnav-links"),s=document.querySelector(".mscrim"),b=document.querySelector(".burger");if(!n||!b)return;function o(v){n.classList.toggle("open",v);s.classList.toggle("open",v);b.setAttribute("aria-expanded",v);document.body.style.overflow=v?"hidden":""}b.addEventListener("click",function(){o(true)});s.addEventListener("click",function(){o(false)});n.querySelector(".mclose").addEventListener("click",function(){o(false)});n.addEventListener("click",function(e){if(e.target.tagName==="A")o(false)});document.addEventListener("keydown",function(e){if(e.key==="Escape")o(false)});})();</script>
+<script>
+window.ADVISOR={
+  title:"Not sure which antivirus fits?",sub:"Answer 4 quick questions and we\u2019ll point you to a good match.",after:2,
+  order:["Norton","McAfee","Avast","Guardio","TotalAV","Bitdefender"],
+  scores:{"Norton":9.8,"McAfee":9.3,"Avast":9.1,"Guardio":9.1,"TotalAV":8.9,"Bitdefender":8.9},
+  questions:[
+   {q:"What do you need to protect?",opts:[
+     {t:"One computer",s:{"Bitdefender":2,"TotalAV":2,"Avast":2}},
+     {t:"Several devices or a family",s:{"Norton":2,"McAfee":2,"Bitdefender":1}},
+     {t:"Mainly my web browsing",s:{"Guardio":3,"Norton":1}}]},
+   {q:"What matters most?",opts:[
+     {t:"VPN and identity tools in one plan",s:{"Norton":3,"McAfee":3}},
+     {t:"A simple, low-cost start",s:{"Avast":3,"TotalAV":2}},
+     {t:"Strong malware protection",s:{"Bitdefender":3,"Norton":1,"McAfee":1}},
+     {t:"Protection from scams and bad sites",s:{"Guardio":3,"Norton":1}}]},
+   {q:"How much does a long money-back window matter?",opts:[
+     {t:"A lot (60 days or more)",s:{"Norton":3}},
+     {t:"A standard 30 days is fine",s:{"McAfee":2,"Bitdefender":2}},
+     {t:"Not important",s:{"Avast":1,"TotalAV":1,"Guardio":1}}]},
+   {q:"How hands-on do you want to be?",opts:[
+     {t:"Set it up once and forget it",s:{"Norton":2,"McAfee":2,"Bitdefender":2}},
+     {t:"I like to start free and upgrade",s:{"Avast":3}},
+     {t:"I only want a browser tool",s:{"Guardio":3}}]}
+  ],
+  why:{"Norton":"Established suite with a 60-day guarantee and VPN and identity options on some plans.","McAfee":"Plans that cover multiple devices, with identity monitoring options.","Avast":"Well-known brand with a free tier and paid plans that add features.","Guardio":"Browser protection focused on scams and malicious sites.","TotalAV":"Straightforward antivirus aimed at budget-conscious users.","Bitdefender":"Malware protection with advanced threat detection."},
+  facts:[{label:"Money-back guarantee",text:"Money-back guarantee: {v}"},{label:"VPN",text:"VPN: {v}"},{label:"Identity protection",text:"Identity protection: {v}"}]
+};
+</script>
+<script src="advisor.js" defer></script>
 </body>
 </html>
