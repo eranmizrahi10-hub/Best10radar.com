@@ -394,6 +394,23 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
   .vs-card p{margin:0;font-size:14px;color:#2A333B;line-height:1.45}
   .vs-card .vs-go{margin-left:auto;padding-right:18px;color:#0E7C7B;font-weight:600;font-size:14px;white-space:nowrap}
   @media (max-width:560px){.vs-card{flex-direction:column;align-items:stretch;gap:0}.vs-card img{width:100%}.vs-card div{padding:12px 16px}.vs-card .vs-go{margin:0;padding:0 16px 14px}}
+  /* guides cards */
+  .gsec{padding:6px 0 30px}
+  .gsec .gh{font-family:'Newsreader',serif;font-size:26px;margin:22px 0 4px;color:#10161C}
+  .gsec .gsub{color:#5B6570;margin:0 0 14px;font-size:15px}
+  .gsec .gsub a{color:#0B5F5E}
+  .gcards{display:grid;grid-template-columns:1fr;gap:16px}
+  @media (min-width:700px){.gcards{grid-template-columns:repeat(2,1fr)}}
+  @media (min-width:960px){.gcards{grid-template-columns:repeat(3,1fr)}}
+  .gcards .gcard{background:#fff;border:1px solid #E1DFD6;border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 2px 12px rgba(16,22,28,.06)}
+  .gcards .gimg{display:block;line-height:0}
+  .gcards .gimg img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}
+  .gcards .gbody{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+  .gcards .gcat{font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:#B97A1D;font-weight:700}
+  .gcards h3{font-size:17px;line-height:1.3;margin:0;font-family:'Newsreader',serif}
+  .gcards h3 a{color:#10161C;text-decoration:none}
+  .gcards p{margin:0;font-size:14px;color:#2A333B;line-height:1.5}
+  .gcards .more{margin-top:auto;display:block;text-align:center;border:1.5px solid #0E7C7B;color:#0E7C7B;border-radius:8px;padding:8px 12px;font-weight:600;font-size:14px;text-decoration:none}
 </style>
 </head>
 <body>
@@ -730,6 +747,7 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
   </div>
 </section>
 
+<section class="gsec"><div class="wrap"><h2 class="gh">Project Management guides and articles</h2><p class="gsub">Plain-language help for choosing. <a href="project-management-software-guides.html">See all Project Management guides</a></p><div class="gcards"><div class="gcard"><a class="gimg" href="monday-com-vs-wrike.html"><img src="img/monday-com-vs-wrike.svg" alt="" loading="lazy" width="640" height="360"></a><div class="gbody"><span class="gcat">Project Management</span><h3><a href="monday-com-vs-wrike.html">monday.com vs. Wrike: How the Two Project Management Tools Compare</a></h3><p>A side-by-side look at monday.com and Wrike: plans, reported starting price (paid), free plan, free trial, and who each one suits best.</p><a class="more" href="monday-com-vs-wrike.html">Read article</a></div></div><div class="gcard"><a class="gimg" href="how-to-choose-project-management-software-for-your-team.html"><img src="img/cat-project-management-software.svg" alt="" loading="lazy" width="640" height="360"></a><div class="gbody"><span class="gcat">Project Management</span><h3><a href="how-to-choose-project-management-software-for-your-team.html">How to Choose Project Management Software for Your Team</a></h3><p>Learn how to evaluate project management tools by team size, workflow, collaboration needs, and ease of adoption before you commit.</p><a class="more" href="how-to-choose-project-management-software-for-your-team.html">Read article</a></div></div><div class="gcard"><a class="gimg" href="kanban-boards-vs-gantt-charts-which-view-do-you-need.html"><img src="img/cat-project-management-software.svg" alt="" loading="lazy" width="640" height="360"></a><div class="gbody"><span class="gcat">Project Management</span><h3><a href="kanban-boards-vs-gantt-charts-which-view-do-you-need.html">Kanban Boards vs. Gantt Charts: Which View Do You Need?</a></h3><p>Compare Kanban boards and Gantt charts, understand what each shows best, and decide which project view fits your team&#x27;s work.</p><a class="more" href="kanban-boards-vs-gantt-charts-which-view-do-you-need.html">Read article</a></div></div></div></div></section>
 <section class="vs-link"><div class="wrap"><a class="vs-card" href="monday-com-vs-wrike.html"><img src="img/monday-com-vs-wrike.svg" alt="" loading="lazy" width="640" height="360"><div><span>Head-to-head</span><strong>monday.com vs. Wrike</strong><p>How the top two compare on the details that matter, and who each suits best.</p></div><em class="vs-go" style="font-style:normal">Read the comparison &rarr;</em></a></div></section>
 <footer>
   <div class="wrap">
