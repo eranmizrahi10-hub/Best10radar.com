@@ -411,6 +411,12 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
   .gcards h3 a{color:#10161C;text-decoration:none}
   .gcards p{margin:0;font-size:14px;color:#2A333B;line-height:1.5}
   .gcards .more{margin-top:auto;display:block;text-align:center;border:1.5px solid #0E7C7B;color:#0E7C7B;border-radius:8px;padding:8px 12px;font-weight:600;font-size:14px;text-decoration:none}
+  /* seasonal banner */
+  .season{display:flex;align-items:center;gap:10px;margin:16px 0 0;padding:10px 14px;max-width:560px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:12px;color:#fff;font-size:14px;line-height:1.4;text-decoration:none}
+  .season:hover{background:rgba(255,255,255,.18)}
+  .season svg{flex:none}
+  .season b{font-weight:600}
+  .season u{white-space:nowrap}
 </style>
 </head>
 <body>
@@ -430,6 +436,13 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
     <h1>Best Home Warranty Companies of 2026<span id="h1-city"></span></h1>
     <p class="lede">Repair or replace broken appliances and home systems for a flat service fee. We lined up six companies on plans, prices, repair guarantees and where they operate.</p>
     <div class="hero-chips"><span>6 companies compared</span><span>Plans from about $30/mo</span><span>Flexible service fees</span></div>
+    <a class="season" id="season" href="what-a-home-warranty-covers-and-what-it-doesnt.html" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/></svg><span><b id="season-t"></b> <span id="season-d"></span> <u>See what plans typically cover &rarr;</u></span></a>
+    <script>(function(){try{var m=new Date().getMonth(),s;
+if(m==11||m<2)s=["Winter check:","Heating and plumbing are the systems many homeowners think about right now."];
+else if(m<5)s=["Spring check:","A good time to look over your water heater, plumbing and appliances."];
+else if(m<8)s=["Summer check:","Air conditioning is the system many homeowners rely on most this time of year."];
+else s=["Fall check:","Before the cold season, many homeowners review their heating system."];
+document.getElementById("season-t").textContent=s[0];document.getElementById("season-d").textContent=s[1];document.getElementById("season").hidden=false;}catch(e){}})();</script>
   </div>
   </div>
   <div class="hero-art" aria-hidden="true">
