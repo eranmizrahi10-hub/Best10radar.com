@@ -433,6 +433,26 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
     .list-card .score-col{padding:0 18px!important}
     .list-card ul.perks li{font-size:14px!important}
   }
+  /* top pick horizontal */
+  @media (min-width:720px){
+    .pop-card,.top2-grid{max-width:none!important}
+    .pop-head{text-align:left;padding:7px 28px;font-size:14px}
+    .pop-body{display:grid!important;grid-template-columns:200px 1fr 240px;column-gap:36px;padding:22px 28px 20px!important;align-items:start}
+    .pop-top{display:contents}
+    .pop-brand{grid-column:1;grid-row:1;align-self:center}
+    .pop-review{grid-column:1;grid-row:2;justify-self:start;margin:8px 0 0}
+    .pop-title{grid-column:2;grid-row:1;font-size:19px;margin:0 0 8px;align-self:center}
+    .pop-checks{grid-column:2;grid-row:2 / span 3;margin:0}
+    .pop-checks li{font-size:14.5px;margin-bottom:6px;line-height:1.5;padding-left:20px}
+    .pop-score{grid-column:3;grid-row:1;text-align:center}
+    .pop-num{font-size:36px}
+    .pop-btns{grid-column:3;grid-row:2;width:100%!important;max-width:none!important;justify-self:stretch;box-sizing:border-box;flex-direction:column;gap:8px;margin-top:10px}
+    .pop-btns .pop-btn,.pop-btns .pop-call{flex:none!important;width:100%}
+    .pop-status{grid-column:3;grid-row:3;width:auto!important;text-align:center;margin:6px 0 0!important}
+  }
+  @media (min-width:720px) and (max-width:959px){
+    .pop-body{grid-template-columns:150px 1fr 210px;column-gap:22px}
+  }
 </style>
 </head>
 <body>
