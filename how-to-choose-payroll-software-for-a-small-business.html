@@ -10,7 +10,7 @@
 
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>How to Choose Payroll Software for a Small Business | Best Radar</title>
+<title>How to Choose Payroll Software for a Small Business</title>
 <meta name="description" content="What to look for in payroll software: tax handling, pay options, reporting, support and costs, plus questions to ask before you sign up.">
 <link rel="canonical" href="https://www.best10radar.com/how-to-choose-payroll-software-for-a-small-business.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -147,6 +147,20 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
   .byline{display:flex;align-items:center;gap:10px;margin:0 0 22px;font-size:13px;color:#5B6570}
   .byline img{width:40px;height:40px;border-radius:50%;object-fit:cover;flex:none;border:1px solid #E1DFD6}
   .byline b{display:block;color:#10161C;font-weight:600;font-size:14px}
+  /* monetization */
+  .mid-cta{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:28px 0;padding:16px 18px;background:#fff;border:1px solid #E1DFD6;border-left:4px solid #0E7C7B;border-radius:12px}
+  .mid-cta .mc-k{flex:none;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:#B97A1D;font-weight:700;width:100%}
+  .mid-cta .mc-t{flex:1;min-width:180px;font-size:15px;line-height:1.4;color:#2A333B}
+  .mid-cta .mc-t b{display:block;font-family:'Newsreader',serif;font-size:19px;color:#10161C}
+  .mid-cta .mc-btn{background:#0E7C7B;color:#fff;font-weight:600;font-size:14.5px;padding:10px 18px;border-radius:8px;text-decoration:none;white-space:nowrap}
+  .sticky-cta{display:none}
+  @media (max-width:959px){
+    .sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;align-items:center;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid #E1DFD6;box-shadow:0 -4px 16px rgba(16,22,28,.10);transform:translateY(110%);transition:transform .2s}
+    .sticky-cta.show{transform:none}
+    .sticky-cta span{flex:1;font-size:13.5px;line-height:1.3;color:#2A333B}
+    .sticky-cta span b{display:block;color:#10161C;font-size:14.5px}
+    .sticky-cta a{background:#0E7C7B;color:#fff;font-weight:600;font-size:14.5px;padding:10px 16px;border-radius:8px;text-decoration:none;white-space:nowrap}
+  }
 </style>
 </head>
 <body>
@@ -169,6 +183,7 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
 <h2>Know what tax handling is included</h2>
 <p>This is the most important point to verify. Some services calculate withholding and then leave payments and filings to you. Others calculate, pay and file on your behalf, at least for certain taxes or in certain states.</p>
 <p>Ask specifically about federal and state payroll tax deposits, quarterly and annual filings, year-end employee forms, and local taxes. Do not assume that a feature listed on a marketing page covers every jurisdiction you need.</p>
+<aside class="mid-cta"><span class="mc-k">Our top pick</span><span class="mc-t"><b>Gusto</b>Rated #1 in our payroll comparison.</span><a class="mc-btn" href="https://gusto.com" target="_blank" rel="sponsored noopener">Visit Gusto</a></aside>
 <h2>Features to compare</h2>
 <p>Beyond tax handling, look at how the software fits your daily routine.</p>
 <p>Consider also how the software handles mistakes. Can you correct a payroll after it is submitted, issue a manual check or run an off-cycle payment? These situations are common, and the process should be clear before you need it.</p>
@@ -193,5 +208,7 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
 </div></main>
 <footer><div class="wrap"><a href="/">Categories</a><a href="guides.html">Guides</a><a href="about.html">About us</a><a href="cookies.html">Cookie policy</a><a href="terms.html">Terms of use</a><a href="privacy.html">Privacy policy</a><a href="contact.html">Contact</a><p>We may earn a commission when you buy through links on this site. <a href="about.html#disclosure" style="margin:0;text-decoration:underline">Advertising disclosure</a></p></div></footer>
 <script id="mnavjs">(function(){var n=document.getElementById("mnav-links"),s=document.querySelector(".mscrim"),b=document.querySelector(".burger");if(!n||!b)return;function o(v){n.classList.toggle("open",v);s.classList.toggle("open",v);b.setAttribute("aria-expanded",v);document.body.style.overflow=v?"hidden":""}b.addEventListener("click",function(){o(true)});s.addEventListener("click",function(){o(false)});n.querySelector(".mclose").addEventListener("click",function(){o(false)});n.addEventListener("click",function(e){if(e.target.tagName==="A")o(false)});document.addEventListener("keydown",function(e){if(e.key==="Escape")o(false)});})();</script>
+<div class="sticky-cta" id="sticky-cta"><span><b>Gusto</b>Our #1 payroll pick</span><a href="https://gusto.com" target="_blank" rel="sponsored noopener">Visit site</a></div>
+<script id="stickyjs">(function(){var b=document.getElementById("sticky-cta");if(!b||!window.matchMedia("(max-width:959px)").matches)return;var hide=false;function u(){b.classList.toggle("show",window.scrollY>500&&!hide)}window.addEventListener("scroll",u,{passive:true});if("IntersectionObserver"in window){var o=new IntersectionObserver(function(e){hide=e.some(function(x){return x.isIntersecting});u()});document.querySelectorAll(".cta-box,.mid-cta,footer").forEach(function(n){o.observe(n)})}})();</script>
 </body>
 </html>

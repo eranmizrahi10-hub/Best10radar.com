@@ -10,7 +10,7 @@
 
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Accident-Only, Accident-and-Illness, or Wellness: Which Pet Plan Fits? | Best Radar</title>
+<title>Accident-Only vs. Illness vs. Wellness Pet Insurance Plans</title>
 <meta name="description" content="Compare accident-only, accident-and-illness, and wellness pet insurance plans and see which type may fit your pet and budget.">
 <link rel="canonical" href="https://www.best10radar.com/accident-only-vs-accident-and-illness-vs-wellness-pet-plans.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -147,6 +147,20 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
   .byline{display:flex;align-items:center;gap:10px;margin:0 0 22px;font-size:13px;color:#5B6570}
   .byline img{width:40px;height:40px;border-radius:50%;object-fit:cover;flex:none;border:1px solid #E1DFD6}
   .byline b{display:block;color:#10161C;font-weight:600;font-size:14px}
+  /* monetization */
+  .mid-cta{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:28px 0;padding:16px 18px;background:#fff;border:1px solid #E1DFD6;border-left:4px solid #0E7C7B;border-radius:12px}
+  .mid-cta .mc-k{flex:none;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:#B97A1D;font-weight:700;width:100%}
+  .mid-cta .mc-t{flex:1;min-width:180px;font-size:15px;line-height:1.4;color:#2A333B}
+  .mid-cta .mc-t b{display:block;font-family:'Newsreader',serif;font-size:19px;color:#10161C}
+  .mid-cta .mc-btn{background:#0E7C7B;color:#fff;font-weight:600;font-size:14.5px;padding:10px 18px;border-radius:8px;text-decoration:none;white-space:nowrap}
+  .sticky-cta{display:none}
+  @media (max-width:959px){
+    .sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;align-items:center;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid #E1DFD6;box-shadow:0 -4px 16px rgba(16,22,28,.10);transform:translateY(110%);transition:transform .2s}
+    .sticky-cta.show{transform:none}
+    .sticky-cta span{flex:1;font-size:13.5px;line-height:1.3;color:#2A333B}
+    .sticky-cta span b{display:block;color:#10161C;font-size:14.5px}
+    .sticky-cta a{background:#0E7C7B;color:#fff;font-weight:600;font-size:14.5px;padding:10px 16px;border-radius:8px;text-decoration:none;white-space:nowrap}
+  }
 </style>
 </head>
 <body>
@@ -168,6 +182,7 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
 <h2>Accident-and-illness plans</h2>
 <p>This is the broadest type of core coverage. It generally covers injuries plus many illnesses, which can include infections, digestive problems, and sometimes cancer or chronic conditions, subject to policy terms.</p>
 <p>Because it covers more, it usually costs more than accident-only. It may suit pets prone to health issues, breeds with known risks, or owners who want to avoid large unexpected bills.</p>
+<aside class="mid-cta"><span class="mc-k">Our top pick</span><span class="mc-t"><b>Pumpkin</b>Rated #1 in our pet insurance comparison.</span><a class="mc-btn" href="https://www.pumpkin.care" target="_blank" rel="sponsored noopener">Visit Pumpkin</a></aside>
 <h2>Wellness plans</h2>
 <p>Wellness coverage, sometimes sold as an add-on, may reimburse routine care such as vaccines, checkups, or preventive treatments. It does not usually protect against a major unexpected event.</p>
 <p>Since routine costs are predictable, this can work more like a budgeting aid than true insurance. Compare what you would pay in premiums with the care it would reimburse.</p>
@@ -190,5 +205,7 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
 </div></main>
 <footer><div class="wrap"><a href="/">Categories</a><a href="guides.html">Guides</a><a href="about.html">About us</a><a href="cookies.html">Cookie policy</a><a href="terms.html">Terms of use</a><a href="privacy.html">Privacy policy</a><a href="contact.html">Contact</a><p>We may earn a commission when you buy through links on this site. <a href="about.html#disclosure" style="margin:0;text-decoration:underline">Advertising disclosure</a></p></div></footer>
 <script id="mnavjs">(function(){var n=document.getElementById("mnav-links"),s=document.querySelector(".mscrim"),b=document.querySelector(".burger");if(!n||!b)return;function o(v){n.classList.toggle("open",v);s.classList.toggle("open",v);b.setAttribute("aria-expanded",v);document.body.style.overflow=v?"hidden":""}b.addEventListener("click",function(){o(true)});s.addEventListener("click",function(){o(false)});n.querySelector(".mclose").addEventListener("click",function(){o(false)});n.addEventListener("click",function(e){if(e.target.tagName==="A")o(false)});document.addEventListener("keydown",function(e){if(e.key==="Escape")o(false)});})();</script>
+<div class="sticky-cta" id="sticky-cta"><span><b>Pumpkin</b>Our #1 pet insurance pick</span><a href="https://www.pumpkin.care" target="_blank" rel="sponsored noopener">Visit site</a></div>
+<script id="stickyjs">(function(){var b=document.getElementById("sticky-cta");if(!b||!window.matchMedia("(max-width:959px)").matches)return;var hide=false;function u(){b.classList.toggle("show",window.scrollY>500&&!hide)}window.addEventListener("scroll",u,{passive:true});if("IntersectionObserver"in window){var o=new IntersectionObserver(function(e){hide=e.some(function(x){return x.isIntersecting});u()});document.querySelectorAll(".cta-box,.mid-cta,footer").forEach(function(n){o.observe(n)})}})();</script>
 </body>
 </html>
