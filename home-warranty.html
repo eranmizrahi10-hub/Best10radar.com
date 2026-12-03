@@ -362,7 +362,7 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
   /* star on first badge */
   .list-card.top>.pick-tag::before{content:"\2605";margin-right:6px;font-size:1em;line-height:1}
   /* desktop layout */
-  @media (min-width:960px){
+  @media (min-width:720px){
     .wrap{max-width:1180px}
     .hero h1{font-size:50px}
     .picks{grid-template-columns:repeat(3,1fr)}
@@ -426,6 +426,13 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
   /* button height 34 */
   .list-card .cta,.list-card .call-link,.list-card .score-col .cta,.list-card .score-col .call-link{height:34px!important;padding-top:0!important;padding-bottom:0!important;font-size:14px!important}
   .pop-btns .pop-btn,.pop-btns .pop-call{height:34px!important;font-size:14px!important}
+  /* tablet/landscape list layout */
+  @media (min-width:720px) and (max-width:959px){
+    .list-card,.list-card.top{grid-template-columns:1fr 220px!important;padding:46px 0 22px 22px!important}
+    .list-card>div:not(.rank):not(.score-col){grid-template-columns:150px 1fr!important;column-gap:22px!important;padding-right:20px!important}
+    .list-card .score-col{padding:0 18px!important}
+    .list-card ul.perks li{font-size:14px!important}
+  }
 </style>
 </head>
 <body>
