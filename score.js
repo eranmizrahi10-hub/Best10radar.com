@@ -9,9 +9,8 @@ var css='.sc-i{cursor:pointer}.sc-i::after{content:"i";display:inline-flex;align
 var st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
 var m=document.createElement('div');m.className='sc-m';m.setAttribute('role','dialog');m.setAttribute('aria-modal','true');m.setAttribute('aria-label','How we score');
 m.innerHTML='<div class="sc-b"><button class="sc-x" aria-label="Close">&times;</button><h3>How we score</h3>'+
-'<p>Each score is our editorial assessment of a provider, based on public information from the provider and independent reviews. Depending on the category, we weigh:</p>'+
-'<ul><li>Price and fees</li><li>Contract terms and flexibility</li><li>Features, equipment or coverage</li><li>Guarantees and cancellation options</li><li>Customer support</li></ul>'+
-'<p>Scores are an opinion, not a lab measurement, and they are not calculated from visitor or click data.</p>'+
+'<p>Scores are our editorial opinion of each provider, based on public information from the provider and independent reviews. We look at things like price, contract terms, features, guarantees and customer support, but we do not calculate scores from a fixed formula.</p>'+
+'<p>The order of providers on this page is also influenced by our commercial relationships. Scores are not a lab measurement and are not based on visitor or click data.</p>'+
 '<p class="sc-n">Best Radar earns affiliate commissions from some providers, which can affect which providers are listed and in what order. See our <a href="advertising-disclosure.html">advertising disclosure</a> and <a href="about.html">About page</a>.</p></div>';
 document.body.appendChild(m);
 function close(){m.classList.remove('open')}
