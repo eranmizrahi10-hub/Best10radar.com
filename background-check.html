@@ -1183,5 +1183,6 @@ const HERO_IMAGE = "";
 
 <script id="adjs">(function(){var d=document.querySelector(".ad-disc");if(!d)return;var b=d.querySelector("button");b.addEventListener("click",function(e){e.stopPropagation();var o=d.classList.toggle("open");b.setAttribute("aria-expanded",o)});document.addEventListener("click",function(e){if(!d.contains(e.target)){d.classList.remove("open");b.setAttribute("aria-expanded",false)}});document.addEventListener("keydown",function(e){if(e.key==="Escape")d.classList.remove("open")});})();</script>
 <script id="mnavjs">(function(){var n=document.getElementById("mnav-links"),s=document.querySelector(".mscrim"),b=document.querySelector(".burger");if(!n||!b)return;function o(v){n.classList.toggle("open",v);s.classList.toggle("open",v);b.setAttribute("aria-expanded",v);document.body.style.overflow=v?"hidden":""}b.addEventListener("click",function(){o(true)});s.addEventListener("click",function(){o(false)});n.querySelector(".mclose").addEventListener("click",function(){o(false)});n.addEventListener("click",function(e){if(e.target.tagName==="A")o(false)});document.addEventListener("keydown",function(e){if(e.key==="Escape")o(false)});})();</script>
+<script src="track.js" defer></script>
 </body>
 </html>
