@@ -1,5 +1,5 @@
 (function(){
-var SEL='.score,.pop-score,.t2-score';
+var SEL='.score,.pop-score';
 var css='.sc-i{cursor:pointer}.sc-i::after{content:"i";display:inline-flex;align-items:center;justify-content:center;width:14px;height:14px;margin-left:5px;border:1px solid currentColor;border-radius:50%;font:600 9px/1 "IBM Plex Sans",sans-serif;opacity:.55;vertical-align:middle;position:relative;top:-1px}'+
 '.sc-m{position:fixed;inset:0;z-index:200;background:rgba(10,14,18,.6);display:none;align-items:center;justify-content:center;padding:16px}.sc-m.open{display:flex}'+
 '.sc-b{background:#fff;color:#10161C;max-width:460px;width:100%;max-height:88vh;overflow:auto;border-radius:12px;padding:26px 24px 22px;position:relative;font-family:"IBM Plex Sans",sans-serif;font-size:14.5px;line-height:1.55;box-shadow:0 20px 60px rgba(0,0,0,.35)}'+
