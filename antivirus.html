@@ -1216,7 +1216,7 @@ var idx=0,hold=0,reduce=window.matchMedia&&matchMedia("(prefers-reduced-motion: 
 function mark(){var best=0,bd=1e9;for(var i=0;i<cards.length;i++){var x=Math.abs(cards[i].offsetLeft-g.offsetLeft-g.scrollLeft);if(x<bd){bd=x;best=i}}idx=best;for(var j=0;j<dots.length;j++)dots[j].className=j===best?"on":""}
 g.addEventListener("scroll",mark,{passive:true});mark();
 ["touchstart","pointerdown","mouseenter"].forEach(function(e){g.addEventListener(e,function(){hold=Date.now()+9000},{passive:true})});
-if(reduce)return;
+if(true)return;
 setInterval(function(){if(window.innerWidth>760||Date.now()<hold||document.hidden)return;var r=g.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;var n=(idx+1)%cards.length;g.scrollTo({left:cards[n].offsetLeft-g.offsetLeft,behavior:"smooth"})},4500);})();</script>
 </body>
 </html>
