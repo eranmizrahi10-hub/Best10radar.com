@@ -450,6 +450,19 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
   /* footer logo teal */
   footer .brand .logo-text span,footer .logo-text span{color:#3FB8B2!important}
 </style>
+<style id="top2car">
+/* top2 carousel */
+@media (max-width:760px){
+.top2{display:block;padding:14px 0 0}
+.top2 .top2-grid{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;max-width:none!important;margin:0 -16px 0 -10px;padding:2px 16px 4px 0}
+.top2 .top2-grid::-webkit-scrollbar{display:none}
+.top2 .t2-card{flex:0 0 84%;max-width:84%;scroll-snap-align:start;scroll-margin-left:0}
+.t2-dots{display:flex;justify-content:center;gap:7px;margin:8px 0 0}
+.t2-dots i{width:7px;height:7px;border-radius:50%;background:#CBC7B8;transition:background .2s,width .2s}
+.t2-dots i.on{background:#0E7C7B;width:18px;border-radius:4px}
+}
+@media (min-width:761px){.t2-dots{display:none}}
+</style>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -1216,5 +1229,13 @@ const HERO_IMAGE = "";
 <script id="mnavjs">(function(){var n=document.getElementById("mnav-links"),s=document.querySelector(".mscrim"),b=document.querySelector(".burger");if(!n||!b)return;function o(v){n.classList.toggle("open",v);s.classList.toggle("open",v);b.setAttribute("aria-expanded",v);document.body.style.overflow=v?"hidden":""}b.addEventListener("click",function(){o(true)});s.addEventListener("click",function(){o(false)});n.querySelector(".mclose").addEventListener("click",function(){o(false)});n.addEventListener("click",function(e){if(e.target.tagName==="A")o(false)});document.addEventListener("keydown",function(e){if(e.key==="Escape")o(false)});})();</script>
 <script src="track.js" defer></script>
 <script src="score.js" defer></script>
+<script id="top2carjs">(function(){var g=document.querySelector(".top2-grid");if(!g||window.innerWidth>760&&!window.matchMedia("(max-width:760px)").matches)return;var cards=g.querySelectorAll(".t2-card");if(cards.length<2)return;
+var d=document.createElement("div");d.className="t2-dots";for(var i=0;i<cards.length;i++){d.appendChild(document.createElement("i"))}g.parentNode.appendChild(d);var dots=d.children;
+var idx=0,hold=0,reduce=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+function mark(){var best=0,bd=1e9;for(var i=0;i<cards.length;i++){var x=Math.abs(cards[i].offsetLeft-g.offsetLeft-g.scrollLeft);if(x<bd){bd=x;best=i}}idx=best;for(var j=0;j<dots.length;j++)dots[j].className=j===best?"on":""}
+g.addEventListener("scroll",mark,{passive:true});mark();
+["touchstart","pointerdown","mouseenter"].forEach(function(e){g.addEventListener(e,function(){hold=Date.now()+9000},{passive:true})});
+if(reduce)return;
+setInterval(function(){if(window.innerWidth>760||Date.now()<hold||document.hidden)return;var r=g.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;var n=(idx+1)%cards.length;g.scrollTo({left:cards[n].offsetLeft-g.offsetLeft,behavior:"smooth"})},4500);})();</script>
 </body>
 </html>
