@@ -458,9 +458,10 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
 .top2 .top2-grid::-webkit-scrollbar{display:none}
 .top2 .t2-card{flex:0 0 84%;max-width:84%;scroll-snap-align:start;scroll-margin-left:0}
 .top2 .t2-tag{display:none}
-.top2 .t2-card:first-child .t2-tag{display:block;align-self:flex-start;margin:10px 0 0 14px;padding:4px 11px;background:#0E7C7B;color:#fff;border-radius:999px;font-size:0;line-height:1}
-.top2 .t2-card:first-child .t2-tag::after{content:"Top Pick";font-size:11.5px;font-weight:600;letter-spacing:.3px;color:#fff}
-.top2 .t2-card:first-child .t2-body{padding-top:8px}
+.top2 .t2-card:first-child{position:relative}
+.top2 .t2-card:first-child .t2-tag{position:absolute;top:0;left:0;display:flex;align-items:center;height:26px;margin:0;padding:0 12px 0 10px;background:#0E7C7B;color:#fff;border-radius:0 0 12px 0;font-size:0;line-height:1}
+.top2 .t2-card:first-child .t2-tag::after{content:"\2605  Top Pick";white-space:pre;font-size:12.5px;font-weight:600;letter-spacing:0;color:#fff}
+.top2 .t2-card:first-child .t2-body{padding-top:32px}
 .top2 .t2-body{padding:12px 14px 12px}
 .top2 .t2-top{margin-bottom:8px;gap:8px}
 .top2 .t2-top .prov-logo,.top2 .t2-top img{height:34px!important;max-width:120px!important;width:auto}
