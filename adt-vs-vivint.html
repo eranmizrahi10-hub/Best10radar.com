@@ -71,12 +71,12 @@
   @media (min-width:960px){body main .wrap{max-width:860px}}
   /* subhead */
   main h2:not(.gh),.section-title{font-size:26px;font-weight:600;line-height:1.25;margin:1.5em 0 .55em;padding:0;background:none;display:block;}
-  main h2:not(.gh)::first-letter,.section-title::first-letter{border-bottom:4px solid #0E7C7B;padding-bottom:1px;}
+  .hw{text-decoration:underline;text-decoration-color:#0E7C7B;text-decoration-thickness:4px;text-underline-offset:6px;text-decoration-skip-ink:none;}
   .section-title{margin-top:0;margin-bottom:.55em;}
   main .related h2:not(.gh),main .gcard h2:not(.gh),.related h2,.gcard h2{font-size:18px;margin:0 0 .5em;}
-  main .related h2:not(.gh)::first-letter,main .gcard h2:not(.gh)::first-letter,.related h2::first-letter,.gcard h2::first-letter{border-bottom:0;padding:0;}
+  
   section.tight{padding-top:22px;padding-bottom:22px;}
-  @media (max-width:760px){main h2:not(.gh),.section-title{font-size:22px;margin:1.3em 0 .5em;}.section-title{margin-top:0;}main h2:not(.gh)::first-letter,.section-title::first-letter{border-bottom-width:3px;}}
+  @media (max-width:760px){main h2:not(.gh),.section-title{font-size:22px;margin:1.3em 0 .5em;}.section-title{margin-top:0;}.hw{text-decoration-thickness:3px;text-underline-offset:5px;}}
 </style>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
@@ -241,5 +241,6 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
 <div class="sticky-cta" id="sticky-cta"><span><b>ADT</b>Our #1 home security pick</span><a href="https://www.adt.com" target="_blank" rel="sponsored noopener">Visit site</a></div>
 <script id="stickyjs">(function(){var b=document.getElementById("sticky-cta");if(!b)return;if(!/Mobi/i.test(navigator.userAgent)||!window.matchMedia("(max-width:959px)").matches){b.parentNode.removeChild(b);return}var hide=false;function u(){b.classList.toggle("show",window.scrollY>500&&!hide)}window.addEventListener("scroll",u,{passive:true});if("IntersectionObserver"in window){var o=new IntersectionObserver(function(e){hide=e.some(function(x){return x.isIntersecting});u()});document.querySelectorAll(".cta-box,.mid-cta,footer").forEach(function(n){o.observe(n)})}})();</script>
 <script src="track.js" defer></script>
+<script id="subhd">(function(){try{document.querySelectorAll('main h2:not(.gh),.section-title').forEach(function(h){if(h.closest('.related,.gcard')||h.querySelector('.hw'))return;var t=h.firstChild;if(!t||t.nodeType!==3)return;var m=t.nodeValue.match(/^(\s*(?:\d+[.)]\s*)?)(\S+)([\s\S]*)$/);if(!m)return;var sp=document.createElement('span');sp.className='hw';sp.textContent=m[2];var rest=document.createTextNode(m[3]);t.nodeValue=m[1];h.insertBefore(sp,t.nextSibling);h.insertBefore(rest,sp.nextSibling);});}catch(e){}})();</script>
 </body>
 </html>
