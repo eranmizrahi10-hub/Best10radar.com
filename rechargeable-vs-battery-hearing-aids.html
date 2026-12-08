@@ -71,12 +71,12 @@
   @media (min-width:960px){body main .wrap{max-width:860px}}
   /* subhead */
   main h2:not(.gh),.section-title{font-size:26px;font-weight:600;line-height:1.25;margin:1.5em 0 .55em;padding:0;background:none;display:block;}
-  main h2:not(.gh)::before,.section-title::before{content:"";display:block;width:46px;height:4px;border-radius:2px;background:#0E7C7B;margin-bottom:10px;}
+  main h2:not(.gh)::first-letter,.section-title::first-letter{border-bottom:4px solid #0E7C7B;padding-bottom:1px;}
   .section-title{margin-top:0;margin-bottom:.55em;}
   main .related h2:not(.gh),main .gcard h2:not(.gh),.related h2,.gcard h2{font-size:18px;margin:0 0 .5em;}
-  main .related h2:not(.gh)::before,main .gcard h2:not(.gh)::before,.related h2::before,.gcard h2::before{display:none;}
+  main .related h2:not(.gh)::first-letter,main .gcard h2:not(.gh)::first-letter,.related h2::first-letter,.gcard h2::first-letter{border-bottom:0;padding:0;}
   section.tight{padding-top:22px;padding-bottom:22px;}
-  @media (max-width:760px){main h2:not(.gh),.section-title{font-size:22px;margin:1.3em 0 .5em;}.section-title{margin-top:0;}main h2:not(.gh)::before,.section-title::before{width:38px;height:3px;margin-bottom:8px;}}
+  @media (max-width:760px){main h2:not(.gh),.section-title{font-size:22px;margin:1.3em 0 .5em;}.section-title{margin-top:0;}main h2:not(.gh)::first-letter,.section-title::first-letter{border-bottom-width:3px;}}
 </style>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
