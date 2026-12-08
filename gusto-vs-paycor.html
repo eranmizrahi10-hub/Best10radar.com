@@ -70,11 +70,13 @@
   .article ul{padding-left:1.2em;}
   @media (min-width:960px){body main .wrap{max-width:860px}}
   /* subhead */
-  main h2:not(.gh),.section-title{display:flex;align-items:center;gap:14px;background:#E3F2F1;color:var(--ink);font-weight:600;font-size:26px;line-height:1.22;padding:14px 18px;border-radius:6px;margin:1.6em 0 .8em;}
-  main h2:not(.gh)::before,.section-title::before{content:"";flex:0 0 26px;height:26px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%230E7C7B' d='M12 0c.9 6.3 5.7 11.1 12 12-6.3.9-11.1 5.7-12 12-.9-6.3-5.7-11.1-12-12C6.3 11.1 11.1 6.3 12 0z'/%3E%3C/svg%3E") center/contain no-repeat;}
-  main .related h2:not(.gh),main .gcard h2:not(.gh),.related h2,.gcard h2{display:block;background:none;padding:0;border-radius:0;font-size:18px;margin:0 0 .5em;}
-  main .related h2:not(.gh)::before,main .gcard h2:not(.gh)::before,.related h2::before,.gcard h2::before{display:none;}
-  @media (max-width:760px){main h2:not(.gh),.section-title{font-size:21px;padding:12px 14px;gap:12px;}main h2:not(.gh)::before,.section-title::before{flex-basis:22px;height:22px;}}
+  main h2:not(.gh),.section-title{font-size:26px;font-weight:600;line-height:1.25;margin:1.5em 0 .55em;padding:0;background:none;display:block;}
+  main h2:not(.gh)::after,.section-title::after{content:"";display:block;width:46px;height:4px;border-radius:2px;background:#0E7C7B;margin-top:9px;}
+  .section-title{margin-top:0;margin-bottom:.55em;}
+  main .related h2:not(.gh),main .gcard h2:not(.gh),.related h2,.gcard h2{font-size:18px;margin:0 0 .5em;}
+  main .related h2:not(.gh)::after,main .gcard h2:not(.gh)::after,.related h2::after,.gcard h2::after{display:none;}
+  section.tight{padding-top:22px;padding-bottom:22px;}
+  @media (max-width:760px){main h2:not(.gh),.section-title{font-size:22px;margin:1.3em 0 .5em;}.section-title{margin-top:0;}main h2:not(.gh)::after,.section-title::after{width:38px;height:3px;margin-top:7px;}}
 </style>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
