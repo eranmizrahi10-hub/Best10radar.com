@@ -11,7 +11,7 @@ var m=document.createElement('div');m.className='sc-m';m.setAttribute('role','di
 m.innerHTML='<div class="sc-b"><button class="sc-x" aria-label="Close">&times;</button><h3>How we score</h3>'+
 '<p>Scores are our editorial opinion of each provider, based on public information from the provider and independent reviews. We look at things like price, contract terms, features, guarantees and customer support, but we do not calculate scores from a fixed formula.</p>'+
 '<p>The order of providers on this page is also influenced by our commercial relationships. Scores are not a lab measurement and are not based on visitor or click data.</p>'+
-'<p class="sc-n">Best Radar earns affiliate commissions from some providers, which can affect which providers are listed and in what order. See our <a href="advertising-disclosure.html">advertising disclosure</a> and <a href="about.html">About page</a>.</p></div>';
+'<p class="sc-n">Best10 Radar earns affiliate commissions from some providers, which can affect which providers are listed and in what order. See our <a href="advertising-disclosure.html">advertising disclosure</a> and <a href="about.html">About page</a>.</p></div>';
 document.body.appendChild(m);
 function close(){m.classList.remove('open')}
 m.addEventListener('click',function(e){if(e.target===m||e.target.className==='sc-x')close()});
