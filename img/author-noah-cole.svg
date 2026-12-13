@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Author illustration">
+<defs><clipPath id="c"><circle cx="60" cy="60" r="60"/></clipPath><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1F4E6B"/><stop offset="1" stop-color="#5FA8A0"/></linearGradient></defs>
+<g clip-path="url(#c)">
+<rect width="120" height="120" fill="url(#g)"/>
+<path d="M6 124c2-26 20-36 54-36s52 10 54 36z" fill="#D8B4A6"/>
+<rect x="49" y="74" width="22" height="18" rx="9" fill="#C58B6A"/>
+<ellipse cx="60" cy="52" rx="23" ry="26" fill="#D49A78"/>
+<path d="M37 46c0-17 10-25 23-25s23 8 23 25c-4-8-9-11-14-12-9 3-19 3-32 12z" fill="#2B2420"/>
+<path d="M38 56c1 17 9 28 22 28s21-11 22-28c-3 9-9 14-22 14S41 65 38 56z" fill="#2B2420"/>
+<path d="M52 66c5 3 11 3 16 0" stroke="#D49A78" stroke-width="3" fill="none" stroke-linecap="round"/>
+<g fill="none" stroke="#B9B4A6" stroke-width="1.8"><circle cx="51" cy="52" r="6.5"/><circle cx="69" cy="52" r="6.5"/><path d="M57.5 52h5"/></g>
+<circle cx="51" cy="52" r="1.8" fill="#2B2420"/><circle cx="69" cy="52" r="1.8" fill="#2B2420"/>
+</g></svg>
