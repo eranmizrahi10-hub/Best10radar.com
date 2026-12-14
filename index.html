@@ -304,11 +304,11 @@ tabs.forEach(function(t){t.addEventListener("click",function(){show(t.dataset.ca
 <script id="mnavjs">(function(){var n=document.getElementById("mnav-links"),s=document.querySelector(".mscrim"),b=document.querySelector(".burger");if(!n||!b)return;function o(v){n.classList.toggle("open",v);s.classList.toggle("open",v);b.setAttribute("aria-expanded",v);document.body.style.overflow=v?"hidden":""}b.addEventListener("click",function(){o(true)});s.addEventListener("click",function(){o(false)});n.querySelector(".mclose").addEventListener("click",function(){o(false)});n.addEventListener("click",function(e){if(e.target.tagName==="A")o(false)});document.addEventListener("keydown",function(e){if(e.key==="Escape")o(false)});})();</script>
 <script src="track.js" defer></script>
 <script>(function(){var s=document.getElementById("lstrip");if(!s)return;var t=s.querySelector(".ltrack");var reduce=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
-if(reduce)return;
+
 t.innerHTML=t.innerHTML+t.innerHTML;var half=0,pos=0,paused=false,last=0;
 function w(){half=t.scrollWidth/2}
 function step(ts){if(!last)last=ts;var dt=Math.min(50,ts-last);last=ts;
-if(!paused&&half){pos+=dt*0.03;if(pos>=half)pos-=half;s.scrollLeft=pos}
+if(!paused&&half){pos+=dt*0.05;if(pos>=half)pos-=half;s.scrollLeft=pos}
 requestAnimationFrame(step)}
 function hold(){paused=true}function go(){pos=s.scrollLeft;paused=false}
 ["mouseenter","touchstart","focusin","pointerdown"].forEach(function(e){s.addEventListener(e,hold,{passive:true})});
