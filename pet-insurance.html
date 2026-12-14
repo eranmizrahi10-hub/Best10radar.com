@@ -541,6 +541,31 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
 }
 </style>
 <style id="nav-align">@media (min-width:720px){header.site .nav{max-width:1180px!important}}</style>
+<style id="cat-side">
+.cat-side{display:none}
+@media (min-width:1180px){
+  .cmp-layout{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:22px;align-items:start}
+  .cmp-main .list-card,.cmp-main .list-card.top{grid-template-columns:1fr 215px}
+  .cmp-main .list-card>div:not(.rank):not(.score-col){grid-template-columns:165px 1fr;column-gap:22px;padding-right:20px}
+  .cmp-main .list-card .score-col{padding:0 16px}
+  .cat-side{display:block;position:sticky;top:18px;align-self:start}
+  .sb-box{background:#fff;border-radius:14px;box-shadow:0 2px 16px rgba(16,22,28,.10);padding:16px 18px;margin-bottom:14px}
+  .sb-box h3{font-family:'IBM Plex Sans',sans-serif;font-size:14px;font-weight:700;letter-spacing:.2px;margin:0 0 10px;color:#10161C}
+  .sb-pick{display:block;text-decoration:none;color:#10161C;padding:7px 0;border-top:1px solid #ECE9DD;font-size:13.5px;line-height:1.35}
+  .sb-pick:first-of-type{border-top:0}
+  .sb-pick small{display:block;color:#0B6665;font-weight:600;font-size:11.5px;letter-spacing:.2px}
+  .sb-art{display:flex;gap:10px;align-items:center;text-decoration:none;color:#10161C;padding:8px 0;border-top:1px solid #ECE9DD;font-size:13px;line-height:1.35;font-weight:500}
+  .sb-art:first-of-type{border-top:0}
+  .sb-art img{width:62px;height:44px;object-fit:cover;border-radius:6px;flex:none}
+  .sb-art:hover,.sb-pick:hover{color:#0B6665}
+  .sb-rv{display:flex;justify-content:space-between;gap:10px;text-decoration:none;color:#10161C;padding:7px 0;border-top:1px solid #ECE9DD;font-size:13.5px}
+  .sb-rv:first-of-type{border-top:0}
+  .sb-rv b{font-family:'IBM Plex Sans',sans-serif;color:#000}
+  .sb-rv span{color:#0B6665;text-decoration:underline}
+  .sb-box p{margin:0 0 8px;font-size:13px;line-height:1.5;color:#3B4148}
+  .sb-more{display:inline-block;font-size:13px;font-weight:600;color:#0B6665}
+}
+</style>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -614,8 +639,9 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
 
 <section id="compare">
   <div class="wrap">
+<div class="cmp-layout"><div class="cmp-main">
 
-    <div class="list-card top">
+    <div id="p1" class="list-card top">
       <span class="pick-tag">Top Rated</span>
       <div class="rank">1</div>
       <div>
@@ -636,7 +662,7 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
         <a href="pet-insurance-reviews.html#pumpkin" class="rv-link">Read review</a>
       </div>
     </div>
-    <div class="list-card">
+    <div id="p2" class="list-card">
       <span class="pick-tag">Fast Claims</span>
       <div class="rank">2</div>
       <div>
@@ -657,7 +683,7 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
         <a href="pet-insurance-reviews.html#lemonade" class="rv-link">Read review</a>
       </div>
     </div>
-    <div class="list-card">
+    <div id="p3" class="list-card">
       <div class="rank">3</div>
       <div>
         <div class="prov-name">ASPCA</div>
@@ -677,7 +703,7 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
         <a href="pet-insurance-reviews.html#aspca" class="rv-link">Read review</a>
       </div>
     </div>
-    <div class="list-card">
+    <div id="p4" class="list-card">
       <div class="rank">4</div>
       <div>
         <div class="prov-name">Pets Best</div>
@@ -701,7 +727,7 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
     <details class="show-more-wrap">
     <summary class="show-more-summary">Show more</summary>
 
-    <div class="list-card">
+    <div id="p5" class="list-card">
       <div class="rank">5</div>
       <div>
         <div class="prov-name">Embrace</div>
@@ -721,7 +747,7 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
         <a href="pet-insurance-reviews.html#embrace" class="rv-link">Read review</a>
       </div>
     </div>
-    <div class="list-card">
+    <div id="p6" class="list-card">
       <div class="rank">6</div>
       <div>
         <div class="prov-name">Trupanion</div>
@@ -741,7 +767,7 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
         <a href="pet-insurance-reviews.html#trupanion" class="rv-link">Read review</a>
       </div>
     </div>
-    <div class="list-card">
+    <div id="p7" class="list-card">
       <div class="rank">7</div>
       <div>
         <div class="prov-name">Spot</div>
@@ -763,6 +789,7 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
     </div>
     </details>
 
+  </div><aside class="cat-side" aria-label="Related guides and reviews"><div class="sb-box"><h3>Quick picks</h3><a class="sb-pick" href="#p1"><small>Top Rated</small>Pumpkin</a><a class="sb-pick" href="#p2"><small>Fast Claims</small>Lemonade</a></div><div class="sb-box"><h3>Read before you choose</h3><a class="sb-art" href="how-pet-insurance-works.html"><img src="img/pi-how-works.webp" alt="" loading="lazy" width="62" height="44"><span>How Pet Insurance Works: Premiums, Deductibles, Reimbursement and Exclusions</span></a><a class="sb-art" href="is-pet-insurance-worth-it.html"><img src="img/pi-worth-it.webp" alt="" loading="lazy" width="62" height="44"><span>Is Pet Insurance Worth It? A Balanced Look</span></a><a class="sb-more" href="pet-insurance-guides.html">All guides &rarr;</a></div><div class="sb-box"><h3>Head to head</h3><a class="sb-art" href="pumpkin-vs-lemonade.html"><img src="img/pi-pumpkin.webp" alt="" loading="lazy" width="62" height="44"><span>Pumpkin vs. Lemonade: How the Two Pet Insurance Providers Compare</span></a></div><div class="sb-box"><h3>Our reviews</h3><a class="sb-rv" href="pet-insurance-reviews.html#pumpkin"><span>Pumpkin</span><b>9.6</b></a><a class="sb-rv" href="pet-insurance-reviews.html#lemonade"><span>Lemonade</span><b>9.4</b></a><a class="sb-rv" href="pet-insurance-reviews.html#aspca"><span>ASPCA</span><b>9.3</b></a><a class="sb-more" href="pet-insurance-reviews.html" style="margin-top:6px">All reviews &rarr;</a></div><div class="sb-box"><h3>How we score</h3><p>Scores come from our side-by-side comparison of price, terms, features and guarantees.</p><a class="sb-more" href="about.html">How Best10 Radar works &rarr;</a></div></aside></div>
   </div>
 </section>
 
