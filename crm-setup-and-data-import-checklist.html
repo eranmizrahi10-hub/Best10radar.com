@@ -212,6 +212,33 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
   footer .brand .logo-text span,footer .logo-text span{color:#3FB8B2!important}
 </style>
 <style id="nav-align">@media (min-width:720px){header.site .nav{max-width:1180px!important}}</style>
+<style id="art-layout">
+.dek{font-size:17.5px;line-height:1.55;color:#3B4148;margin:0 0 16px}
+.art-side{display:none}
+@media (min-width:1100px){
+ body main .wrap{max-width:1180px!important;display:grid;grid-template-columns:minmax(0,1fr) 320px;column-gap:44px}
+ body main .wrap>*{grid-column:1;min-width:0}
+ body main .wrap>img.hero-img{grid-column:2;grid-row:1 / span 4;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;margin:0;align-self:start;border-radius:12px}
+ body main .wrap>.art-side{grid-column:2;grid-row:5 / span 300;align-self:start;position:sticky;top:18px;display:block}
+ header.site .nav{max-width:1180px!important}
+ .dek{font-size:19px}
+ .sb-box{background:#fff;border-radius:14px;box-shadow:0 2px 16px rgba(16,22,28,.10);padding:16px 18px;margin-bottom:14px}
+ .sb-box h3{font-family:'IBM Plex Sans',sans-serif;font-size:14px;font-weight:700;letter-spacing:.2px;margin:0 0 10px;color:#10161C}
+ .sb-pick{display:block;text-decoration:none;color:#10161C;padding:7px 0;border-top:1px solid #ECE9DD;font-size:13.5px;line-height:1.35}
+ .sb-pick:first-of-type{border-top:0}
+ .sb-pick small{display:block;color:#0B6665;font-weight:600;font-size:11.5px;letter-spacing:.2px}
+ .sb-art{display:flex;gap:10px;align-items:center;text-decoration:none;color:#10161C;padding:8px 0;border-top:1px solid #ECE9DD;font-size:13px;line-height:1.35;font-weight:500}
+ .sb-art:first-of-type{border-top:0}
+ .sb-art img{width:62px;height:44px;object-fit:cover;border-radius:6px;flex:none;margin:0}
+ .sb-art:hover,.sb-pick:hover{color:#0B6665}
+ .sb-rv{display:flex;justify-content:space-between;gap:10px;text-decoration:none;color:#10161C;padding:7px 0;border-top:1px solid #ECE9DD;font-size:13.5px}
+ .sb-rv:first-of-type{border-top:0}
+ .sb-rv b{font-family:'IBM Plex Sans',sans-serif;color:#000}
+ .sb-rv span{color:#0B6665;text-decoration:underline}
+ .sb-box p{margin:0 0 8px;font-size:13px;line-height:1.5;color:#3B4148}
+ .sb-more{display:inline-block;font-size:13px;font-weight:600;color:#0B6665}
+}
+</style>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -221,6 +248,7 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
 <main><div class="wrap">
 <div class="crumbs"><a href="crm-software.html">Home</a> / <a href="crm-software-guides.html">Guides</a></div>
 <h1>A CRM Setup and Data Import Checklist for Small Teams</h1>
+<p class="dek">Use this practical checklist to set up a new CRM, clean your contact data, import it safely, and get your team using it from the first week.</p>
 <div class="byline"><img src="img/author-noah-cole.svg" alt="Noah Cole" width="40" height="40"><div><b>By Noah Cole</b>Updated November 2026 &middot; 5 min read</div></div>
 <img class="hero-img" src="img/crm-import.webp" alt="CRM Software" width="640" height="360">
 <div class="take"><strong>Key takeaways</strong><ul><li>Define your goals and fields before you touch an import file.</li><li>Clean and de-duplicate data first; a CRM only reflects what you put in.</li><li>Test with a small batch, then train the team and set simple data rules.</li></ul></div>
@@ -253,6 +281,7 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
 <h3>How do I avoid duplicates?</h3><p>Clean your file first, use email address as a matching key where possible, and learn how your CRM handles duplicates during import. A regular cleanup helps afterward.</p>
 <div class="related"><h2>Keep reading</h2><ul><li><a href="how-to-choose-a-crm-for-a-small-business.html"><img src="img/t-crm-choose.webp" alt="" loading="lazy" width="96" height="72"><span>How to Choose a CRM for a Small Business</span></a></li><li><a href="crm-vs-spreadsheet-when-to-switch.html"><img src="img/t-crm-vs-sheet.webp" alt="" loading="lazy" width="96" height="72"><span>CRM vs. Spreadsheet: When Is It Time to Switch?</span></a></li><li><a href="sales-pipeline-stages-explained.html"><img src="img/t-crm-pipeline.webp" alt="" loading="lazy" width="96" height="72"><span>Sales Pipeline Stages Explained and How to Define Yours</span></a></li><li><a href="monday-crm-vs-hubspot.html"><img src="img/t-vs-monday-crm-vs-hubspot.webp" alt="" loading="lazy" width="96" height="72"><span>monday CRM vs. HubSpot: How the Two CRM Platforms Compare</span></a></li><li><a href="crm-software.html"><img src="img/t-crm-pipeline.webp" alt="" loading="lazy" width="96" height="72"><span>Best CRM software of 2026: our full comparison</span></a></li><li class="rel-more"><a href="crm-software-guides.html"><span>All CRM software guides &rarr;</span></a></li></ul></div>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Should I import all my old contacts?", "acceptedAnswer": {"@type": "Answer", "text": "Not necessarily. Import people who are relevant now or likely to be. Stale or duplicate records add clutter, and you can archive older files separately in case you need them."}}, {"@type": "Question", "name": "What file format is best for importing?", "acceptedAnswer": {"@type": "Answer", "text": "Most CRMs accept CSV files, which are simple and widely supported. Check your tool's import guide for any column or size requirements."}}, {"@type": "Question", "name": "How do I avoid duplicates?", "acceptedAnswer": {"@type": "Answer", "text": "Clean your file first, use email address as a matching key where possible, and learn how your CRM handles duplicates during import. A regular cleanup helps afterward."}}]}</script>
+<aside class="cat-side art-side" aria-label="Related guides and reviews"><div class="sb-box"><h3>Quick picks</h3><a class="sb-pick" href="crm-software.html#p1"><small>Top Rated</small>monday CRM</a><a class="sb-pick" href="crm-software.html#p2"><small>Free Plan Available</small>HubSpot</a></div><div class="sb-box"><h3>Read before you choose</h3><a class="sb-art" href="how-to-choose-a-crm-for-a-small-business.html"><img src="img/crm-choose.webp" alt="" loading="lazy" width="62" height="44"><span>How to Choose a CRM for a Small Business</span></a><a class="sb-more" href="crm-software-guides.html">All guides &rarr;</a></div><div class="sb-box"><h3>Head to head</h3><a class="sb-art" href="monday-crm-vs-hubspot.html"><img src="img/vs-monday-crm-vs-hubspot.webp" alt="" loading="lazy" width="62" height="44"><span>monday CRM vs. HubSpot: How the Two CRM Platforms Compare</span></a><a class="sb-art" href="crm-vs-spreadsheet-when-to-switch.html"><img src="img/crm-vs-sheet.webp" alt="" loading="lazy" width="62" height="44"><span>CRM vs. Spreadsheet: When Is It Time to Switch?</span></a></div><div class="sb-box"><h3>Our reviews</h3><a class="sb-rv" href="crm-software-reviews.html#monday-crm"><span>monday CRM</span><b>9.9</b></a><a class="sb-rv" href="crm-software-reviews.html#hubspot"><span>HubSpot</span><b>9.3</b></a><a class="sb-rv" href="crm-software-reviews.html#honeybook"><span>HoneyBook</span><b>9.1</b></a><a class="sb-more" href="crm-software-reviews.html" style="margin-top:6px">All reviews &rarr;</a></div><div class="sb-box"><h3>How we score</h3><p>Scores come from our side-by-side comparison of price, terms, features and guarantees.</p><a class="sb-more" href="about.html">How Best10 Radar works &rarr;</a></div></aside>
 </div></main>
 <footer><div class="wrap"><a href="/">Categories</a><a href="guides.html">Guides</a><a href="about.html">About us</a><a href="advertising-disclosure.html">Advertising disclosure</a><a href="cookies.html">Cookie policy</a><a href="terms.html">Terms of use</a><a href="privacy.html">Privacy policy</a><a href="contact.html">Contact</a><p>We may earn a commission when you buy through links on this site. <a href="advertising-disclosure.html" style="margin:0;text-decoration:underline">Advertising disclosure</a></p></div></footer>
 <script id="mnavjs">(function(){var n=document.getElementById("mnav-links"),s=document.querySelector(".mscrim"),b=document.querySelector(".burger");if(!n||!b)return;function o(v){n.classList.toggle("open",v);s.classList.toggle("open",v);b.setAttribute("aria-expanded",v);document.body.style.overflow=v?"hidden":""}b.addEventListener("click",function(){o(true)});s.addEventListener("click",function(){o(false)});n.querySelector(".mclose").addEventListener("click",function(){o(false)});n.addEventListener("click",function(e){if(e.target.tagName==="A")o(false)});document.addEventListener("keydown",function(e){if(e.key==="Escape")o(false)});})();</script>

@@ -212,6 +212,33 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
   footer .brand .logo-text span,footer .logo-text span{color:#3FB8B2!important}
 </style>
 <style id="nav-align">@media (min-width:720px){header.site .nav{max-width:1180px!important}}</style>
+<style id="art-layout">
+.dek{font-size:17.5px;line-height:1.55;color:#3B4148;margin:0 0 16px}
+.art-side{display:none}
+@media (min-width:1100px){
+ body main .wrap{max-width:1180px!important;display:grid;grid-template-columns:minmax(0,1fr) 320px;column-gap:44px}
+ body main .wrap>*{grid-column:1;min-width:0}
+ body main .wrap>img.hero-img{grid-column:2;grid-row:1 / span 4;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;margin:0;align-self:start;border-radius:12px}
+ body main .wrap>.art-side{grid-column:2;grid-row:5 / span 300;align-self:start;position:sticky;top:18px;display:block}
+ header.site .nav{max-width:1180px!important}
+ .dek{font-size:19px}
+ .sb-box{background:#fff;border-radius:14px;box-shadow:0 2px 16px rgba(16,22,28,.10);padding:16px 18px;margin-bottom:14px}
+ .sb-box h3{font-family:'IBM Plex Sans',sans-serif;font-size:14px;font-weight:700;letter-spacing:.2px;margin:0 0 10px;color:#10161C}
+ .sb-pick{display:block;text-decoration:none;color:#10161C;padding:7px 0;border-top:1px solid #ECE9DD;font-size:13.5px;line-height:1.35}
+ .sb-pick:first-of-type{border-top:0}
+ .sb-pick small{display:block;color:#0B6665;font-weight:600;font-size:11.5px;letter-spacing:.2px}
+ .sb-art{display:flex;gap:10px;align-items:center;text-decoration:none;color:#10161C;padding:8px 0;border-top:1px solid #ECE9DD;font-size:13px;line-height:1.35;font-weight:500}
+ .sb-art:first-of-type{border-top:0}
+ .sb-art img{width:62px;height:44px;object-fit:cover;border-radius:6px;flex:none;margin:0}
+ .sb-art:hover,.sb-pick:hover{color:#0B6665}
+ .sb-rv{display:flex;justify-content:space-between;gap:10px;text-decoration:none;color:#10161C;padding:7px 0;border-top:1px solid #ECE9DD;font-size:13.5px}
+ .sb-rv:first-of-type{border-top:0}
+ .sb-rv b{font-family:'IBM Plex Sans',sans-serif;color:#000}
+ .sb-rv span{color:#0B6665;text-decoration:underline}
+ .sb-box p{margin:0 0 8px;font-size:13px;line-height:1.5;color:#3B4148}
+ .sb-more{display:inline-block;font-size:13px;font-weight:600;color:#0B6665}
+}
+</style>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -221,6 +248,7 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
 <main><div class="wrap">
 <div class="crumbs"><a href="payroll-software.html">Home</a> / <a href="payroll-software-guides.html">Guides</a></div>
 <h1>Small-Business Payroll Taxes: A Plain-Language Overview</h1>
+<p class="dek">A general overview of federal, state and local payroll taxes, deposits and year-end forms, with reminders to confirm details with professionals.</p>
 <div class="byline"><img src="img/author-noah-cole.svg" alt="Noah Cole" width="40" height="40"><div><b>By Noah Cole</b>Updated November 2026 &middot; 6 min read</div></div>
 <img class="hero-img" src="img/pr-taxes.webp" alt="Payroll" width="640" height="360">
 <div class="take"><strong>Key takeaways</strong><ul><li>Payroll taxes involve federal, state and sometimes local obligations.</li><li>Deposits and filings follow schedules set by the agencies.</li><li>Confirm your specific requirements with a tax professional, the IRS and state agencies.</li></ul></div>
@@ -255,6 +283,7 @@ header.site .burger,header.site .mclose{display:none;background:none;border:0;pa
 <h3>Who should I ask about my specific situation?</h3><p>A qualified tax professional, the IRS and your state and local agencies can confirm rules, rates and deadlines that apply to your business.</p>
 <div class="related"><h2>Keep reading</h2><ul><li><a href="how-to-choose-payroll-software-for-a-small-business.html"><img src="img/t-pr-choose.webp" alt="" loading="lazy" width="96" height="72"><span>How to Choose Payroll Software for a Small Business</span></a></li><li><a href="common-payroll-mistakes-and-how-to-avoid-them.html"><img src="img/t-pr-mistakes.webp" alt="" loading="lazy" width="96" height="72"><span>Common Payroll Mistakes and How to Avoid Them</span></a></li><li><a href="employees-vs-independent-contractors-payroll.html"><img src="img/t-pr-contract.webp" alt="" loading="lazy" width="96" height="72"><span>Employees vs. Independent Contractors: What It Means for Payroll</span></a></li><li><a href="gusto-vs-paycor.html"><img src="img/t-vs-gusto-vs-paycor.webp" alt="" loading="lazy" width="96" height="72"><span>Gusto vs. Paycor: How the Two Payroll Services Compare</span></a></li><li><a href="payroll-software.html"><img src="img/t-pr-contract.webp" alt="" loading="lazy" width="96" height="72"><span>Best payroll of 2026: our full comparison</span></a></li><li class="rel-more"><a href="payroll-software-guides.html"><span>All payroll guides &rarr;</span></a></li></ul></div>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need an employer identification number?", "acceptedAnswer": {"@type": "Answer", "text": "Employers generally need an EIN for payroll reporting. Check with the IRS and your state about registration requirements before paying your first employee."}}, {"@type": "Question", "name": "Can payroll software handle all of this?", "acceptedAnswer": {"@type": "Answer", "text": "It can automate calculations, deposits and filings to varying degrees. Confirm exactly what your provider covers, and remember that you remain responsible for compliance."}}, {"@type": "Question", "name": "Who should I ask about my specific situation?", "acceptedAnswer": {"@type": "Answer", "text": "A qualified tax professional, the IRS and your state and local agencies can confirm rules, rates and deadlines that apply to your business."}}]}</script>
+<aside class="cat-side art-side" aria-label="Related guides and reviews"><div class="sb-box"><h3>Quick picks</h3><a class="sb-pick" href="payroll-software.html#p1"><small>#1</small>Gusto</a><a class="sb-pick" href="payroll-software.html#p2"><small>#2</small>Paycor</a><a class="sb-pick" href="payroll-software.html#p3"><small>#3</small>Patriot Software</a></div><div class="sb-box"><h3>Read before you choose</h3><a class="sb-art" href="how-to-choose-payroll-software-for-a-small-business.html"><img src="img/pr-choose.webp" alt="" loading="lazy" width="62" height="44"><span>How to Choose Payroll Software for a Small Business</span></a><a class="sb-more" href="payroll-software-guides.html">All guides &rarr;</a></div><div class="sb-box"><h3>Head to head</h3><a class="sb-art" href="gusto-vs-paycor.html"><img src="img/vs-gusto-vs-paycor.webp" alt="" loading="lazy" width="62" height="44"><span>Gusto vs. Paycor: How the Two Payroll Services Compare</span></a></div><div class="sb-box"><h3>Our reviews</h3><a class="sb-rv" href="payroll-software-reviews.html#gusto"><span>Gusto</span><b>9.8</b></a><a class="sb-rv" href="payroll-software-reviews.html#paycor"><span>Paycor</span><b>9.0</b></a><a class="sb-rv" href="payroll-software-reviews.html#patriot-software"><span>Patriot Software</span><b>8.7</b></a><a class="sb-more" href="payroll-software-reviews.html" style="margin-top:6px">All reviews &rarr;</a></div><div class="sb-box"><h3>How we score</h3><p>Scores come from our side-by-side comparison of price, terms, features and guarantees.</p><a class="sb-more" href="about.html">How Best10 Radar works &rarr;</a></div></aside>
 </div></main>
 <footer><div class="wrap"><a href="/">Categories</a><a href="guides.html">Guides</a><a href="about.html">About us</a><a href="advertising-disclosure.html">Advertising disclosure</a><a href="cookies.html">Cookie policy</a><a href="terms.html">Terms of use</a><a href="privacy.html">Privacy policy</a><a href="contact.html">Contact</a><p>We may earn a commission when you buy through links on this site. <a href="advertising-disclosure.html" style="margin:0;text-decoration:underline">Advertising disclosure</a></p></div></footer>
 <script id="mnavjs">(function(){var n=document.getElementById("mnav-links"),s=document.querySelector(".mscrim"),b=document.querySelector(".burger");if(!n||!b)return;function o(v){n.classList.toggle("open",v);s.classList.toggle("open",v);b.setAttribute("aria-expanded",v);document.body.style.overflow=v?"hidden":""}b.addEventListener("click",function(){o(true)});s.addEventListener("click",function(){o(false)});n.querySelector(".mclose").addEventListener("click",function(){o(false)});n.addEventListener("click",function(e){if(e.target.tagName==="A")o(false)});document.addEventListener("keydown",function(e){if(e.key==="Escape")o(false)});})();</script>
